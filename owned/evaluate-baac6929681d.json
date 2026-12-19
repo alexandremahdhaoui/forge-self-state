@@ -1,0 +1,44 @@
+{
+  "revision": {
+    "id": "baac6929681d",
+    "createdAt": "2026-12-19T12:26:08.725136142Z",
+    "repos": {
+      "forge": "17129e7d4f8e050c02657849961899fe89191ec5",
+      "forge-ci": "a51f934cf98c4dcaf6e860bccf22405e92811d98",
+      "forge-ci-spec": "8ec5d121b6ecc79df1d869a24449265b18a5aeca",
+      "forge-dev-codegen": "5c2ba1e12ef8d9c81d295615b4907441997b5f74",
+      "forge-factory": "88a2ffad46c151ca90173e0b74134083b4376239",
+      "forge-register": "cf80cbf1c8c7b453746c683216409f9b45e4078d",
+      "forge-register-spec": "9c8935c82cb2abfd4b64381401d71f38ef53fa7d",
+      "forge-revision-spec": "f9a44a242755fb8ba09ce3bc1ccc2953e8461ef2",
+      "forge-self-factory": "7278e1a1d660606c4eb9a8c51a389822f5d80887",
+      "forge-self-register": "b460517a7b6e58ed605943a3f4b49bc20f8fe41b"
+    }
+  },
+  "version": "v0.51.0",
+  "tag": "v0.51.0",
+  "previous": "v0.50.10",
+  "reason": "Release v0.51.0 (major): \"⚠ a go.work member engine runs at its declared version and a member with none is refused by name\" in forge.",
+  "repos": {
+    "forge": "17129e7d4f8e050c02657849961899fe89191ec5",
+    "forge-ci": "a51f934cf98c4dcaf6e860bccf22405e92811d98",
+    "forge-ci-spec": "8ec5d121b6ecc79df1d869a24449265b18a5aeca",
+    "forge-dev-codegen": "5c2ba1e12ef8d9c81d295615b4907441997b5f74",
+    "forge-factory": "88a2ffad46c151ca90173e0b74134083b4376239",
+    "forge-register": "cf80cbf1c8c7b453746c683216409f9b45e4078d",
+    "forge-register-spec": "9c8935c82cb2abfd4b64381401d71f38ef53fa7d",
+    "forge-revision-spec": "f9a44a242755fb8ba09ce3bc1ccc2953e8461ef2",
+    "forge-self-factory": "7278e1a1d660606c4eb9a8c51a389822f5d80887"
+  },
+  "trees": {
+    "forge": "bc3cfbb0dea459fd34e48cafc51be13177ac08cf9b5533e6f0cd539f0af89d19",
+    "forge-ci": "f645e3262532b8c9a4cb48b01f67cd741ae26c8cc6a30431c1d9072a809006ff",
+    "forge-ci-spec": "405cc6c4cc7ccffb75bdd38122ed83a0beb4575c1e853d3c96c681029d4d4f4a",
+    "forge-dev-codegen": "d36638a36626375d56f96f5f9fb98b5373f2772a491c60ba3e26488eb6322514",
+    "forge-factory": "a6f7fbdf7b438d3c272c6bd5f75f52648c755939ab12ec2515ea69209889dce1",
+    "forge-register": "75f1d792f96a568dfa53b5c753373b701e39312d2b7b7b60faf36be718b36cbc",
+    "forge-register-spec": "090bd9471917a6a28ab33ce73a6d96722d72a4462d9ff38203bdad743088aa15",
+    "forge-revision-spec": "793510ede0a5270da13ac33007b3124a37d7b662d14296e2f530ab3c2350e4f0",
+    "forge-self-factory": "3b16df15b65620c4f2e3485bddd9d2aadd8e3fd7b971ce93a9a6711d58cc6953"
+  }
+}
