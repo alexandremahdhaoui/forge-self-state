@@ -1,0 +1,10 @@
+{
+  "revision": "7af0c4d2cff1",
+  "stage": "release",
+  "substage": "release-artifacts",
+  "engine": "release-artifacts",
+  "status": "passed",
+  "startedAt": "2026-12-23T23:22:08.992960899Z",
+  "duration": 236.638069432,
+  "message": "published v0.51.0"
+}
