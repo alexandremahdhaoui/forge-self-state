@@ -1,0 +1,44 @@
+{
+  "revision": {
+    "id": "0b6aa587ae48",
+    "createdAt": "2026-12-23T23:38:03.942917815Z",
+    "repos": {
+      "forge": "17129e7d4f8e050c02657849961899fe89191ec5",
+      "forge-ci": "cde92b998ff7cc2971fae78b2ecf1536e21f9e36",
+      "forge-ci-spec": "8ec5d121b6ecc79df1d869a24449265b18a5aeca",
+      "forge-dev-codegen": "83429a3616b065fce4a7ca74ef999cada1f1b73b",
+      "forge-factory": "04080ede979dc265ab5e8471fcc5975613d335ed",
+      "forge-register": "cf80cbf1c8c7b453746c683216409f9b45e4078d",
+      "forge-register-spec": "9c8935c82cb2abfd4b64381401d71f38ef53fa7d",
+      "forge-revision-spec": "f9a44a242755fb8ba09ce3bc1ccc2953e8461ef2",
+      "forge-self-factory": "eb10c496cca30365c65f4289f677becffbad6ba2",
+      "forge-self-register": "92c0ccb876633aaac956f11ca58b072fc2a354bd"
+    }
+  },
+  "version": "v0.52.0",
+  "tag": "v0.52.0",
+  "previous": "v0.51.0",
+  "reason": "Release v0.52.0 (major): \"⚠ a port entry holds the settings of its kind below spec\" in forge-dev-codegen.",
+  "repos": {
+    "forge": "17129e7d4f8e050c02657849961899fe89191ec5",
+    "forge-ci": "cde92b998ff7cc2971fae78b2ecf1536e21f9e36",
+    "forge-ci-spec": "8ec5d121b6ecc79df1d869a24449265b18a5aeca",
+    "forge-dev-codegen": "83429a3616b065fce4a7ca74ef999cada1f1b73b",
+    "forge-factory": "04080ede979dc265ab5e8471fcc5975613d335ed",
+    "forge-register": "cf80cbf1c8c7b453746c683216409f9b45e4078d",
+    "forge-register-spec": "9c8935c82cb2abfd4b64381401d71f38ef53fa7d",
+    "forge-revision-spec": "f9a44a242755fb8ba09ce3bc1ccc2953e8461ef2",
+    "forge-self-factory": "eb10c496cca30365c65f4289f677becffbad6ba2"
+  },
+  "trees": {
+    "forge": "bc3cfbb0dea459fd34e48cafc51be13177ac08cf9b5533e6f0cd539f0af89d19",
+    "forge-ci": "6cd2b9c6b8d3005c572629eceb0140c3e38de8c6fda279b9449fe86af9a1d800",
+    "forge-ci-spec": "405cc6c4cc7ccffb75bdd38122ed83a0beb4575c1e853d3c96c681029d4d4f4a",
+    "forge-dev-codegen": "524530060c524198fe96b38e7764dcae1f5de33195790d940f8672a9defb03f8",
+    "forge-factory": "8511ac9608c833066f118a9ca8cd91a1d7e902e487e6beb5a510f7a8ed1c374d",
+    "forge-register": "75f1d792f96a568dfa53b5c753373b701e39312d2b7b7b60faf36be718b36cbc",
+    "forge-register-spec": "090bd9471917a6a28ab33ce73a6d96722d72a4462d9ff38203bdad743088aa15",
+    "forge-revision-spec": "793510ede0a5270da13ac33007b3124a37d7b662d14296e2f530ab3c2350e4f0",
+    "forge-self-factory": "005721026fedcd4ea96bcfa658b5b09ecb6a347c5c2627b72f8e9f45f38c1541"
+  }
+}
