@@ -1,0 +1,44 @@
+{
+  "revision": {
+    "id": "890917aa276c",
+    "createdAt": "2026-12-24T13:59:09.710240343Z",
+    "repos": {
+      "forge": "8f8248ddf47d319cac9797518d850cc8965a8e41",
+      "forge-ci": "236462837a8012558e8047d6fffcf66ac3c729a2",
+      "forge-ci-spec": "bf20ba2d268461242b2f691ddf89cf2817dd0c7f",
+      "forge-dev-codegen": "81edc055e284192126a15da9cc64b45218160061",
+      "forge-factory": "239aeb6f0f6f4e84952448545f33642693f9d681",
+      "forge-register": "e8ab3e2c007075fa9abf89cc0936aac8bc5c33f0",
+      "forge-register-spec": "55876235786daa137819e85e7145aeee76a35576",
+      "forge-revision-spec": "41e1068093c5f0e51422d7a7cc522d0596c70625",
+      "forge-self-factory": "d97c3dc4cdefa341f57c653c0008bd3bc9e48409",
+      "forge-self-register": "08c9e8a9a3d843f0a2a3e239087bbbc691ca418f"
+    }
+  },
+  "version": "v0.54.0",
+  "tag": "v0.54.0",
+  "previous": "v0.53.1",
+  "reason": "Release v0.54.0 (minor): \"✨ Generated files carry the license header of the repository\" in forge.",
+  "repos": {
+    "forge": "8f8248ddf47d319cac9797518d850cc8965a8e41",
+    "forge-ci": "236462837a8012558e8047d6fffcf66ac3c729a2",
+    "forge-ci-spec": "bf20ba2d268461242b2f691ddf89cf2817dd0c7f",
+    "forge-dev-codegen": "81edc055e284192126a15da9cc64b45218160061",
+    "forge-factory": "239aeb6f0f6f4e84952448545f33642693f9d681",
+    "forge-register": "e8ab3e2c007075fa9abf89cc0936aac8bc5c33f0",
+    "forge-register-spec": "55876235786daa137819e85e7145aeee76a35576",
+    "forge-revision-spec": "41e1068093c5f0e51422d7a7cc522d0596c70625",
+    "forge-self-factory": "d97c3dc4cdefa341f57c653c0008bd3bc9e48409"
+  },
+  "trees": {
+    "forge": "ab3a72f02d16c80c725417441189724a3ddb367b265e813c6757747908d17a1f",
+    "forge-ci": "b28c323bd005175039d7762076ab3b8e0f9c2cdb41e431b6a7399a0bc04e96f8",
+    "forge-ci-spec": "67379890e1ce9b1c052af32d7ce8b0d82f5f5f067de3034083829808164db54b",
+    "forge-dev-codegen": "89ac8fdd21fa6ff83134ee992dfb14c9635b4c258b10dfafa94242f4aa2e264b",
+    "forge-factory": "1ad0f8432f0847b4fcbb277d0aab1fdc3899166ea3561b291a243490952b53ec",
+    "forge-register": "ee7ccf1a2125abe549e714ca5f480e8f271ef3cb0b5a94b118d9377cbaa70d5a",
+    "forge-register-spec": "0ce100344d12c0b0839b4039d35d6ce6e31b69019e0d0b4262d157ab344006b6",
+    "forge-revision-spec": "0e22f5f83f2109c48d118fe5044409ebd77c6074389bec0d3df872879adbfe16",
+    "forge-self-factory": "f4bcc16a2538b68cf468109bb28962f9a3285a20e4601db7a0ab08b56aac2768"
+  }
+}
