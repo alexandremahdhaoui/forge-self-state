@@ -8,6 +8,14 @@
     "manager": "github"
   },
   {
+    "resource": "actions-secret/alexandremahdhaoui/forge-engine-container/FORGE_CI_DISPATCH_TOKEN",
+    "manager": "github"
+  },
+  {
+    "resource": "actions-secret/alexandremahdhaoui/forge-engine-kubernetes/FORGE_CI_DISPATCH_TOKEN",
+    "manager": "github"
+  },
+  {
     "resource": "actions-secret/alexandremahdhaoui/forge-factory/FORGE_CI_DISPATCH_TOKEN",
     "manager": "github"
   },
@@ -28,7 +36,15 @@
     "manager": "github"
   },
   {
+    "resource": "actions-secret/alexandremahdhaoui/forge-self-factory/FORGE_REGISTRY_KEY",
+    "manager": "github"
+  },
+  {
     "resource": "actions-secret/alexandremahdhaoui/forge/FORGE_CI_DISPATCH_TOKEN",
+    "manager": "github"
+  },
+  {
+    "resource": "actions-secret/alexandremahdhaoui/testenv-vm/FORGE_CI_DISPATCH_TOKEN",
     "manager": "github"
   },
   {
@@ -96,6 +112,14 @@
     "manager": "github"
   },
   {
+    "resource": "file-content/forge-engine-container/.github/workflows/notify.yaml",
+    "manager": "github"
+  },
+  {
+    "resource": "file-content/forge-engine-kubernetes/.github/workflows/notify.yaml",
+    "manager": "github"
+  },
+  {
     "resource": "file-content/forge-factory/.github/workflows/notify.yaml",
     "manager": "github"
   },
@@ -128,11 +152,23 @@
     "manager": "github"
   },
   {
+    "resource": "file-content/testenv-vm/.github/workflows/notify.yaml",
+    "manager": "github"
+  },
+  {
     "resource": "workflow-enabled/alexandremahdhaoui/forge-ci-spec/notify.yaml",
     "manager": "github"
   },
   {
     "resource": "workflow-enabled/alexandremahdhaoui/forge-ci/notify.yaml",
+    "manager": "github"
+  },
+  {
+    "resource": "workflow-enabled/alexandremahdhaoui/forge-engine-container/notify.yaml",
+    "manager": "github"
+  },
+  {
+    "resource": "workflow-enabled/alexandremahdhaoui/forge-engine-kubernetes/notify.yaml",
     "manager": "github"
   },
   {
@@ -165,6 +201,10 @@
   },
   {
     "resource": "workflow-enabled/alexandremahdhaoui/forge/notify.yaml",
+    "manager": "github"
+  },
+  {
+    "resource": "workflow-enabled/alexandremahdhaoui/testenv-vm/notify.yaml",
     "manager": "github"
   }
 ]
