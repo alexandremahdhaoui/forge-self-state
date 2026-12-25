@@ -1,0 +1,21 @@
+{
+  "revision": "b35fffab15e6",
+  "stage": "index",
+  "substage": "registry",
+  "engine": "release-artifacts",
+  "status": "passed",
+  "startedAt": "2026-12-25T21:34:28.191993547Z",
+  "duration": 12.522261374,
+  "message": "the registry of engines waits for its signature in /__w/forge-self-factory/forge-self-factory/.forge-ci/artifacts/registry/index.json",
+  "forge": {
+    "artifacts": [
+      {
+        "name": "registry",
+        "type": "registry",
+        "location": ".forge-ci/artifacts/registry/index.json",
+        "timestamp": "",
+        "version": ""
+      }
+    ]
+  }
+}
