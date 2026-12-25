@@ -1,0 +1,53 @@
+{
+  "revision": {
+    "id": "b35fffab15e6",
+    "createdAt": "2026-12-25T20:52:30.680238865Z",
+    "repos": {
+      "forge": "dfab2653c0a643c9c982560bccc3fae65d3242bd",
+      "forge-ci": "3126849fe58980533e245eb92b0de612ed4120cf",
+      "forge-ci-spec": "642d5d3727251db91160f767e11482144793813e",
+      "forge-dev-codegen": "cc526080ffa1a289b24bc799ebbc00ac2b9dc129",
+      "forge-engine-container": "afb6446b996e049996af6836d3c943004d36f326",
+      "forge-engine-kubernetes": "33290be3fa4a2f6662e3a9f1495216474489c098",
+      "forge-factory": "ebed69a0e8f26b211a3f9d7436008e64be566a09",
+      "forge-register": "3c084643e3b0b024ef99be660c4e1a8f90e4938f",
+      "forge-register-spec": "3605cb0788bb8b6922daa5c5b7c71b9c3fdd516c",
+      "forge-revision-spec": "7a6ef079f03830f0d4610d17006c45892730d3d2",
+      "forge-self-factory": "29263204843b3e33a3dccddff6d2b8b522508ded",
+      "forge-self-register": "604b08d95c0d4c2fd940d33d279eb59361aa0ea1",
+      "testenv-vm": "f01c8c37660e4fc1808915b64e651c0766a5b25b"
+    }
+  },
+  "version": "v0.60.0",
+  "tag": "v0.60.0",
+  "previous": "v0.59.0",
+  "reason": "Release v0.60.0 (major): \"⚠ A small grammar decides which patterns a document may use\" in forge.",
+  "repos": {
+    "forge": "dfab2653c0a643c9c982560bccc3fae65d3242bd",
+    "forge-ci": "3126849fe58980533e245eb92b0de612ed4120cf",
+    "forge-ci-spec": "642d5d3727251db91160f767e11482144793813e",
+    "forge-dev-codegen": "cc526080ffa1a289b24bc799ebbc00ac2b9dc129",
+    "forge-engine-container": "afb6446b996e049996af6836d3c943004d36f326",
+    "forge-engine-kubernetes": "33290be3fa4a2f6662e3a9f1495216474489c098",
+    "forge-factory": "ebed69a0e8f26b211a3f9d7436008e64be566a09",
+    "forge-register": "3c084643e3b0b024ef99be660c4e1a8f90e4938f",
+    "forge-register-spec": "3605cb0788bb8b6922daa5c5b7c71b9c3fdd516c",
+    "forge-revision-spec": "7a6ef079f03830f0d4610d17006c45892730d3d2",
+    "forge-self-factory": "29263204843b3e33a3dccddff6d2b8b522508ded",
+    "testenv-vm": "f01c8c37660e4fc1808915b64e651c0766a5b25b"
+  },
+  "trees": {
+    "forge": "3ba219b436e2607ee78df9e3adce5b092682c46873789dbfa7e6f4aae92715a5",
+    "forge-ci": "ca8b988865c3202c530dc5ebcb6a68c136191c82ad83e2d60408922537b463a4",
+    "forge-ci-spec": "253fa00517e5ea86ec6797350e829ee4f5aefb789354a90a95127a96f4f01830",
+    "forge-dev-codegen": "39cc2aeb89f418b830415ae74ad253fb018cce73e09e5493c6e66f2eb058e4ee",
+    "forge-engine-container": "26d140b7bc7dc991058e873ce47e31cb13c4ff40707c78878234e7cc23c209f0",
+    "forge-engine-kubernetes": "726025090ae24f3dd200ddd1b1932fb025a1cc93cebade9512dd96f14904f35a",
+    "forge-factory": "a79bb3538d4c256f7fceb9307f7d9a51f1dca00cae7a793ffe5955c9eecf6a0e",
+    "forge-register": "5d0836cdedace9de5c0257203b16b2dce0d45e2b81b45e4b2e8ed7e5fe255daa",
+    "forge-register-spec": "bfb994a01c2adb886883662d92373a8b799c6aa2e6c095e7bd1df74ae9ad1625",
+    "forge-revision-spec": "2afa4ed87b12a64dd7884367d700c611152f5394cd188cb9133c3c249a654618",
+    "forge-self-factory": "1b0958cfbe32fb300b088f18b90d45342a958eb4ad98ed108e7dcaa7bd5f4e52",
+    "testenv-vm": "ed09b30f5cda9248abcf1267fd8031b8bd69605ecfa35db3499bb1ef05ed40da"
+  }
+}
