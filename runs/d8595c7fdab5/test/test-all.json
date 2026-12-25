@@ -1,0 +1,907 @@
+{
+  "revision": "d8595c7fdab5",
+  "stage": "test",
+  "substage": "test-all",
+  "engine": "here",
+  "status": "failed",
+  "startedAt": "2026-12-25T03:16:39.531538245Z",
+  "duration": 90.522234047,
+  "message": "target \"test-all\" exited 1 in /__w/forge-self-factory/forge-self-factory/forge-ci",
+  "output": "... earlier output dropped ...\nmock/zz_generated.Renderer.go version=v3.7.3\n2026-12-25T03:16:46.376919101Z INF Executing template file=internal/mocks/clidrivermock/zz_generated.Reconciler.go version=v3.7.3\n2026-12-25T03:16:46.379265020Z INF Writing template to file file=internal/mocks/clidrivermock/zz_generated.Reconciler.go version=v3.7.3\n2026-12-25T03:16:46.379666111Z INF Executing template file=internal/mocks/engineadaptermock/zz_generated.Caller.go version=v3.7.3\n2026-12-25T03:16:46.380692685Z INF Writing template to file file=internal/mocks/engineadaptermock/zz_generated.Caller.go version=v3.7.3\n2026-12-25T03:16:46.381048751Z INF Executing template file=internal/mocks/githubadaptermock/zz_generated.API.go version=v3.7.3\n2026-12-25T03:16:46.386314397Z INF Writing template to file file=internal/mocks/githubadaptermock/zz_generated.API.go version=v3.7.3\n2026-12-25T03:16:46.386684363Z INF Executing template file=internal/mocks/gitadaptermock/zz_generated.Git.go version=v3.7.3\n2026-12-25T03:16:46.395526450Z INF Writing template to file file=internal/mocks/gitadaptermock/zz_generated.Git.go version=v3.7.3\n2026-12-25T03:16:46.395916203Z INF Executing template file=internal/mocks/managercontrollermock/zz_generated.TalosKubeconfig.go version=v3.7.3\n2026-12-25T03:16:46.397063590Z INF Writing template to file file=internal/mocks/managercontrollermock/zz_generated.TalosKubeconfig.go version=v3.7.3\n2026-12-25T03:16:46.397416187Z INF Executing template file=internal/mocks/managercontrollermock/zz_generated.Kubernetes.go version=v3.7.3\n2026-12-25T03:16:46.398764044Z INF Writing template to file file=internal/mocks/managercontrollermock/zz_generated.Kubernetes.go version=v3.7.3\n2026-12-25T03:16:46.399144833Z INF Executing template file=internal/mocks/machineconfigcontrollermock/zz_generated.Registry.go version=v3.7.3\n2026-12-25T03:16:46.400170616Z INF Writing template to file file=internal/mocks/machineconfigcontrollermock/zz_generated.Registry.go version=v3.7.3\n2026-12-25T03:16:46.400566862Z INF Executing template file=internal/mocks/machineconfigcontrollermock/zz_generated.Talosconfig.go version=v3.7.3\n2026-12-25T03:16:46.402685925Z INF Writing template to file file=internal/mocks/machineconfigcontrollermock/zz_generated.Talosconfig.go version=v3.7.3\n2026-12-25T03:16:46.403066090Z INF Executing template file=internal/mocks/execadaptermock/zz_generated.Runner.go version=v3.7.3\n2026-12-25T03:16:46.405064950Z INF Writing template to file file=internal/mocks/execadaptermock/zz_generated.Runner.go version=v3.7.3\n2026-12-25T03:16:46.405422225Z INF Executing template file=internal/mocks/fsadaptermock/zz_generated.FS.go version=v3.7.3\n2026-12-25T03:16:46.411818124Z INF Writing template to file file=internal/mocks/fsadaptermock/zz_generated.FS.go version=v3.7.3\n2026/12/25 03:16:46 Building generate-docs using generic-builder\n2026/12/25 03:16:46 Executing command: go [run ./cmd/docgen] (context: /__w/forge-self-factory/forge-self-factory/forge-ci) for linux/amd64\n2026/12/25 03:16:46 Stdout: docgen: wrote cmd/ci-artifact-container/docs/usage.md\ndocgen: wrote cmd/ci-artifact-container/docs/schema.md\ndocgen: wrote cmd/ci-artifact-container/docs/list.yaml\ndocgen: wrote cmd/ci-artifact-kubernetes/docs/usage.md\ndocgen: wrote cmd/ci-artifact-kubernetes/docs/schema.md\ndocgen: wrote cmd/ci-artifact-kubernetes/docs/list.yaml\ndocgen: wrote cmd/ci-artifact-release/docs/usage.md\ndocgen: wrote cmd/ci-artifact-release/docs/schema.md\ndocgen: wrote cmd/ci-artifact-release/docs/list.yaml\ndocgen: wrote cmd/ci-artifact-talos/docs/usage.md\ndocgen: wrote cmd/ci-artifact-talos/docs/schema.md\ndocgen: wrote cmd/ci-artifact-talos/docs/list.yaml\ndocgen: wrote cmd/ci-compute-github/docs/usage.md\ndocgen: wrote cmd/ci-compute-github/docs/schema.md\ndocgen: wrote cmd/ci-compute-github/docs/list.yaml\ndocgen: wrote cmd/ci-compute-local/docs/usage.md\ndocgen: wrote cmd/ci-compute-local/docs/schema.md\ndocgen: wrote cmd/ci-compute-local/docs/list.yaml\ndocgen: wrote cmd/ci-gate-manual/docs/usage.md\ndocgen: wrote cmd/ci-gate-manual/docs/schema.md\ndocgen: wrote cmd/ci-gate-manual/docs/list.yaml\ndocgen: wrote cmd/ci-manager-dryrun/docs/usage.md\ndocgen: wrote cmd/ci-manager-dryrun/docs/schema.md\ndocgen: wrote cmd/ci-manager-dryrun/docs/list.yaml\ndocgen: wrote cmd/ci-manager-github/docs/usage.md\ndocgen: wrote cmd/ci-manager-github/docs/schema.md\ndocgen: wrote cmd/ci-manager-github/docs/list.yaml\ndocgen: wrote cmd/ci-manager-kubernetes/docs/usage.md\ndocgen: wrote cmd/ci-manager-kubernetes/docs/schema.md\ndocgen: wrote cmd/ci-manager-kubernetes/docs/list.yaml\ndocgen: wrote cmd/ci-manager-local/docs/usage.md\ndocgen: wrote cmd/ci-manager-local/docs/schema.md\ndocgen: wrote cmd/ci-manager-local/docs/list.yaml\ndocgen: wrote cmd/ci-manager-talos/docs/usage.md\ndocgen: wrote cmd/ci-manager-talos/docs/schema.md\ndocgen: wrote cmd/ci-manager-talos/docs/list.yaml\ndocgen: wrote cmd/ci-manager-terraform/docs/usage.md\ndocgen: wrote cmd/ci-manager-terraform/docs/schema.md\ndocgen: wrote cmd/ci-manager-terraform/docs/list.yaml\ndocgen: wrote cmd/ci-promotion-all/docs/usage.md\ndocgen: wrote cmd/ci-promotion-all/docs/schema.md\ndocgen: wrote cmd/ci-promotion-all/docs/list.yaml\ndocgen: wrote cmd/ci-state-git/docs/usage.md\ndocgen: wrote cmd/ci-state-git/docs/schema.md\ndocgen: wrote cmd/ci-state-git/docs/list.yaml\ndocgen: wrote cmd/ci-trigger-watch/docs/usage.md\ndocgen: wrote cmd/ci-trigger-watch/docs/schema.md\ndocgen: wrote cmd/ci-trigger-watch/docs/list.yaml\ndocgen: wrote docs/concepts.md\ndocgen: wrote docs/decisions.md\nBuilding 1 artifact(s) with forge://go-format...\n2026/12/25 03:16:46 Building format-code using go-format\n2026/12/25 03:16:46 Formatting Go code at: .\ngo: downloading mvdan.cc/gofumpt v0.6.0\ngo: downloading golang.org/x/sync v0.6.0\ngo: downloading github.com/google/go-cmp v0.6.0\ngo: downloading golang.org/x/mod v0.14.0\ngo: downloading golang.org/x/tools v0.17.0\nFormatted Go code at .\nBuilding 17 artifact(s) with forge://go-build...\n2026/12/25 03:16:48 Building 17 artifacts in batch using go-build\n2026/12/25 03:16:48 Building forge-ci using go-build\n2026/12/25 03:16:48 Building binary: forge-ci from ./cmd/forge-ci for linux/amd64, linux/arm64\nall modules verified\n2026/12/25 03:17:00 [DEBUG] detectDependenciesForArtifact called for: ./cmd/forge-ci (artifact: forge-ci)\n2026/12/25 03:17:00 [DEBUG] findMainPackageFile result: isMain=true, mainFile=/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/forge-ci/main.go\n2026/12/25 03:17:00 Detected main package in /__w/forge-self-factory/forge-self-factory/forge-ci/cmd/forge-ci/main.go, attempting dependency detection\n2026/12/25 03:17:00 Detected 34 dependencies for forge-ci\nBuilt binary: forge-ci for linux/amd64 (version: b3eb424bcaa9b6ddf4e51330503d88615dccd555)\n2026/12/25 03:17:12 [DEBUG] detectDependenciesForArtifact called for: ./cmd/forge-ci (artifact: forge-ci)\n2026/12/25 03:17:12 [DEBUG] findMainPackageFile result: isMain=true, mainFile=/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/forge-ci/main.go\n2026/12/25 03:17:12 Detected main package in /__w/forge-self-factory/forge-self-factory/forge-ci/cmd/forge-ci/main.go, attempting dependency detection\n2026/12/25 03:17:12 Detected 34 dependencies for forge-ci\nBuilt binary: forge-ci for linux/arm64 (version: b3eb424bcaa9b6ddf4e51330503d88615dccd555)\n2026/12/25 03:17:12 Building ci-manager-local using go-build\n2026/12/25 03:17:12 Building binary: ci-manager-local from ./cmd/ci-manager-local for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-manager-local\ncmd/ci-manager-local/zz_generated.mcp.go:60:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-manager-local/zz_generated.mcp.go:60:67: undefined: engineframework.Description\n2026/12/25 03:17:33 Building ci-manager-dryrun using go-build\n2026/12/25 03:17:33 Building binary: ci-manager-dryrun from ./cmd/ci-manager-dryrun for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-manager-dryrun\ncmd/ci-manager-dryrun/zz_generated.mcp.go:60:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-manager-dryrun/zz_generated.mcp.go:60:67: undefined: engineframework.Description\n2026/12/25 03:17:33 Building ci-manager-github using go-build\n2026/12/25 03:17:33 Building binary: ci-manager-github from ./cmd/ci-manager-github for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-manager-github\ncmd/ci-manager-github/zz_generated.mcp.go:60:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-manager-github/zz_generated.mcp.go:60:67: undefined: engineframework.Description\n2026/12/25 03:17:33 Building ci-manager-kubernetes using go-build\n2026/12/25 03:17:33 Building binary: ci-manager-kubernetes from ./cmd/ci-manager-kubernetes for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-manager-kubernetes\ncmd/ci-manager-kubernetes/zz_generated.mcp.go:60:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-manager-kubernetes/zz_generated.mcp.go:60:67: undefined: engineframework.Description\n2026/12/25 03:18:06 Building ci-manager-talos using go-build\n2026/12/25 03:18:06 Building binary: ci-manager-talos from ./cmd/ci-manager-talos for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-manager-talos\ncmd/ci-manager-talos/zz_generated.mcp.go:60:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-manager-talos/zz_generated.mcp.go:60:67: undefined: engineframework.Description\n2026/12/25 03:18:06 Building ci-manager-terraform using go-build\n2026/12/25 03:18:06 Building binary: ci-manager-terraform from ./cmd/ci-manager-terraform for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-manager-terraform\ncmd/ci-manager-terraform/zz_generated.mcp.go:60:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-manager-terraform/zz_generated.mcp.go:60:67: undefined: engineframework.Description\n2026/12/25 03:18:07 Building ci-compute-github using go-build\n2026/12/25 03:18:07 Building binary: ci-compute-github from ./cmd/ci-compute-github for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-compute-github\ncmd/ci-compute-github/zz_generated.mcp.go:114:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-compute-github/zz_generated.mcp.go:114:67: undefined: engineframework.Description\n2026/12/25 03:18:07 Building ci-compute-local using go-build\n2026/12/25 03:18:07 Building binary: ci-compute-local from ./cmd/ci-compute-local for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-compute-local\ncmd/ci-compute-local/zz_generated.mcp.go:114:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-compute-local/zz_generated.mcp.go:114:67: undefined: engineframework.Description\n2026/12/25 03:18:07 Building ci-state-git using go-build\n2026/12/25 03:18:07 Building binary: ci-state-git from ./cmd/ci-state-git for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-state-git\ncmd/ci-state-git/zz_generated.mcp.go:114:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-state-git/zz_generated.mcp.go:114:67: undefined: engineframework.Description\n2026/12/25 03:18:07 Building ci-artifact-container using go-build\n2026/12/25 03:18:07 Building binary: ci-artifact-container from ./cmd/ci-artifact-container for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-artifact-container\ncmd/ci-artifact-container/zz_generated.mcp.go:78:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-artifact-container/zz_generated.mcp.go:78:67: undefined: engineframework.Description\n2026/12/25 03:18:09 Building ci-artifact-release using go-build\n2026/12/25 03:18:09 Building binary: ci-artifact-release from ./cmd/ci-artifact-release for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-artifact-release\ncmd/ci-artifact-release/zz_generated.mcp.go:78:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-artifact-release/zz_generated.mcp.go:78:67: undefined: engineframework.Description\n2026/12/25 03:18:09 Building ci-artifact-talos using go-build\n2026/12/25 03:18:09 Building binary: ci-artifact-talos from ./cmd/ci-artifact-talos for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-artifact-talos\ncmd/ci-artifact-talos/zz_generated.mcp.go:78:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-artifact-talos/zz_generated.mcp.go:78:67: undefined: engineframework.Description\n2026/12/25 03:18:09 Building ci-artifact-kubernetes using go-build\n2026/12/25 03:18:09 Building binary: ci-artifact-kubernetes from ./cmd/ci-artifact-kubernetes for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-artifact-kubernetes\ncmd/ci-artifact-kubernetes/zz_generated.mcp.go:78:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-artifact-kubernetes/zz_generated.mcp.go:78:67: undefined: engineframework.Description\n2026/12/25 03:18:09 Building ci-trigger-watch using go-build\n2026/12/25 03:18:09 Building binary: ci-trigger-watch from ./cmd/ci-trigger-watch for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-trigger-watch\ncmd/ci-trigger-watch/zz_generated.mcp.go:78:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-trigger-watch/zz_generated.mcp.go:78:67: undefined: engineframework.Description\n2026/12/25 03:18:09 Building ci-gate-manual using go-build\n2026/12/25 03:18:09 Building binary: ci-gate-manual from ./cmd/ci-gate-manual for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-gate-manual\ncmd/ci-gate-manual/zz_generated.mcp.go:78:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-gate-manual/zz_generated.mcp.go:78:67: undefined: engineframework.Description\n2026/12/25 03:18:09 Building ci-promotion-all using go-build\n2026/12/25 03:18:09 Building binary: ci-promotion-all from ./cmd/ci-promotion-all for linux/amd64, linux/arm64\n# github.com/alexandremahdhaoui/forge-ci/cmd/ci-promotion-all\ncmd/ci-promotion-all/zz_generated.mcp.go:78:18: undefined: engineframework.RegisterDescriptionTools\ncmd/ci-promotion-all/zz_generated.mcp.go:78:67: undefined: engineframework.Description\n❌ Build failed: build completed with errors: [build failed for forge://go-build: build failed: Batch build completed with errors: [Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1]]\nError: build failed: build completed with errors: [build failed for forge://go-build: build failed: Batch build completed with errors: [Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1 Build failed: go build for linux/amd64 failed: exit status 1]]\n",
+  "forge": {
+    "artifacts": [
+      {
+        "name": "gen-ci-manager-github",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:fdbe3f62cc4347160b766570707b7de12cd62d5b9628e4a76f00ec3833538cc3",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github/forge-dev.yaml",
+            "digest": "sha256:b577fba0a32652d0c3a01bd0f6326faae03c9a747bf342e011f2fbac7e082a89"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github/docs/usage.md",
+            "digest": "sha256:a310cbefbb9009cfe0e5cca2db32b4cfa09ed4c0b8cdfd7e144f707ab0bd4414"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github/zz_generated.runnable.yaml",
+            "digest": "sha256:280fc0b714dc13bbfe5570d5057519717d81fe5d6311a2dc0ae1710d0878c83c"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github/zz_generated.spec.go",
+            "digest": "sha256:3b7b1a7b108bb0f6c861a936df54e48ce1b56399b42e45bcf2f2e97d0e47ac61"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github/zz_generated.mcp.go",
+            "digest": "sha256:5e9bfa97ebc82db8c6ae2d9ea1e7228a4e77b2caedd0293de4eb225239cc5088"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github/zz_generated.main.go",
+            "digest": "sha256:c47b06cbb5a459b914ffa6007083b5048c042f8866b829d9927c06d12c0e444a"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github/zz_generated.docs.go",
+            "digest": "sha256:1e5f5292daf371f8ec6f443ec923a68a80fb8a3cc804cc170bc6cfccae77c42f"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github/docs/schema.md",
+            "digest": "sha256:437336e6b6882e7eff774fc2204141205f4c8751b7ccb6fbfba55dcf0022b2d9"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-github/docs/list.yaml",
+            "digest": "sha256:3d506d52f773019cdc52fd75ace218a9563cd9244aa4b4147b4f5b90c19552ed"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-manager-kubernetes",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:801cd3d57aa4c8d564bc347a04950bd462cb3e0795433b030c71f2f18bcb2c75",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes/forge-dev.yaml",
+            "digest": "sha256:9245ba0ebb96b40d1b300646d54cf7246a262a22c52a2b15e7c4780a656ecb0f"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes/docs/usage.md",
+            "digest": "sha256:c38ba4f7a474188d781bc4c26b4c1aa3ae4be4ba1026f468d740acb20fa17bfc"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes/zz_generated.runnable.yaml",
+            "digest": "sha256:43523442c82e41220d3f8d7edb7026186a3c6dae091ea51039c9a2a981c0eeb2"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes/zz_generated.spec.go",
+            "digest": "sha256:3f517f7deecee0548fad56dfd4813ea2b677f956cada5218d94d2a8a991f27aa"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes/zz_generated.mcp.go",
+            "digest": "sha256:3000d372df09b7942111868aca42ea065cdf0e76f72edac9420cc0014508e9a0"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes/zz_generated.main.go",
+            "digest": "sha256:0fda9a3c300632dc23ff139fd72796fd4c88c362d1c4d14cf2f41642c96b589f"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes/zz_generated.docs.go",
+            "digest": "sha256:1e6945d446c80992d5b7843d8de8004ee6b0118c4e9a3536cc08a138eef439fc"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes/docs/schema.md",
+            "digest": "sha256:8094ed7ac86fe2ec8c70fc7b8918d18dd58b49f62ed0402abc2993f381964634"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-kubernetes/docs/list.yaml",
+            "digest": "sha256:2e54fa0526758fca638eaeef62f9d66b8721f65c1931e1dbdc502ec14e977e37"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-manager-talos",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:732bd6d8c0dff31d276dd26a10483340f774b7147f9579fef22bc58d928e1ac1",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos/forge-dev.yaml",
+            "digest": "sha256:00a89d8879cef96743d70dd9c00ad4a9cad67d7a722cce24453c901d852c33fe"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos/docs/usage.md",
+            "digest": "sha256:06b4d8362aa84c13881e05d17addbdbae63f5f002b7e98329e5c89cf6eda9cae"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos/zz_generated.runnable.yaml",
+            "digest": "sha256:160de7156f6d2731395531d0763c888206fd8ed1783032c429b9943b762f5ff9"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos/zz_generated.spec.go",
+            "digest": "sha256:c696b60f1f3c906981e70d5a635551d2632b69e08bb5e796aca91772c3e9dab1"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos/zz_generated.mcp.go",
+            "digest": "sha256:7e29db632fbfc7850ec72917e206c9a8b35772f395ddbd9c2cd304aba1056e3f"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos/zz_generated.main.go",
+            "digest": "sha256:aaef9927af22c5cef9ae1b17e2856038ded2aa080e916d9dd11a138e7439022c"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos/zz_generated.docs.go",
+            "digest": "sha256:13c3ed18d7bfa26679f2d9c561dfe1618c663b223cf5f40ee945280a1e935780"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos/docs/schema.md",
+            "digest": "sha256:9f84ec8d15fc9b3cf04be99aa589e1000138b37a405787c7d3e1fe9785dc5c5d"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-talos/docs/list.yaml",
+            "digest": "sha256:7a1755df84c117cfe979874229c8e0f5380a17fef1ad479341562faad6ccf073"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-gate-manual",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:327402ad28c5264163fcda15926bc304cdbea6a03f76050cc3cc3a83a356ef8e",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual/forge-dev.yaml",
+            "digest": "sha256:b2a0957f3612760175490e9e8742d1fb6552e5c0cd36173f647afab09fff8eff"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual/docs/usage.md",
+            "digest": "sha256:b013dbb8979fccdb0f0af4db0ac728e2de1b7dbaa91f7285625ada290350cb79"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual/zz_generated.runnable.yaml",
+            "digest": "sha256:728d8b3ad2773c7e533a9d88030c6b52a51a11d754b9fbfa2dede3460e37b68d"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual/zz_generated.spec.go",
+            "digest": "sha256:57f7163f451871f4b547f6f06b2fd8a3ae1e148457ac8e0874c8a0b81b792d58"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual/zz_generated.mcp.go",
+            "digest": "sha256:67a7619a2859f111210e3bab98ab3a083a2f651a6700f6df3987b34f04069de3"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual/zz_generated.main.go",
+            "digest": "sha256:dbd686f61b9e3df61957786b537ac9bcf18def189453dac0d36ab91dbb81b9e4"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual/zz_generated.docs.go",
+            "digest": "sha256:0978f2ab779a7e50d7ab95f2bbd09f1b658b0f105cd5d3d4d1c6787ec0f7a2b8"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual/docs/schema.md",
+            "digest": "sha256:829808f6c4b983b672282d23a5c84a872ba1258ef6381884ea71a954c5681be5"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-gate-manual/docs/list.yaml",
+            "digest": "sha256:7acabafc5aa5bfb7e2c64dfa37607ea144f9ec3319b9b966ccd07bd8cdfbf73f"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "generate-mocks",
+        "type": "command-output",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci",
+        "timestamp": "2026-12-25T03:16:46Z",
+        "version": "mockery-exit0"
+      },
+      {
+        "name": "gen-ci-manager-terraform",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:b25e35118c8752cb4a6c971800baad50ab6775d9df3f7a8aae51a3ddf130ef91",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform/forge-dev.yaml",
+            "digest": "sha256:50ab4584e2b2ca1e276da2b19a214a6c80e9e70fb0d0320c384173173802c3e0"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform/docs/usage.md",
+            "digest": "sha256:3cd0e3ba8cd20c20a2db37ca2ba8166c23262e0cfca30fc1bc2df5eaa8607e89"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform/zz_generated.runnable.yaml",
+            "digest": "sha256:05d8089e2b37aca3cb04058ed07030fb76a823d1d4b7f3b814b122c36c391f69"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform/zz_generated.spec.go",
+            "digest": "sha256:92645f23cd14188bb18eb4188097e4fd33fd3ba7129faafb796a1b92675e0b8e"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform/zz_generated.mcp.go",
+            "digest": "sha256:e2d3ee8d879869f91a1b3402575ad88dad215d7fe924fa215f9ad2117b9d5980"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform/zz_generated.main.go",
+            "digest": "sha256:34988dc50f6722c82a5b1e21fdb12e43f9484f751a4fb21e5ef25bade035774c"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform/zz_generated.docs.go",
+            "digest": "sha256:4b7d352aeee37b452e380ebbcd1acb4844d2fc81abbb66d9c887638ee241094b"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform/docs/schema.md",
+            "digest": "sha256:75b5ea4459342c855ccdf43eda418048c5b028bb62867a5b4d984a85c2adfcb2"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-terraform/docs/list.yaml",
+            "digest": "sha256:03318f636b42c3cb13c58c0cfd1fd8673871913e2badfd8b2fe9e3745d5b5ae1"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-compute-github",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:1d00a2dd3f2a4394021dafe89031b261198cc4f1b3211c7dc74cd970c83a6b96",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github/forge-dev.yaml",
+            "digest": "sha256:7e32dbe5d48a3bfc81ce823e952eca8ee0f3a6649f9603e3ba31a4342ef10dfb"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github/docs/usage.md",
+            "digest": "sha256:d9ba920b657cb1d33155b1d47f1697111fe76b6d8f2f187e64810199119928e7"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github/zz_generated.runnable.yaml",
+            "digest": "sha256:01a109c9a72e174e8385bb39dfe089b7909c9df0f54e80d3c1dcfd73c4faeb6c"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github/zz_generated.spec.go",
+            "digest": "sha256:f7ad022c84be67bda2f548398353f25957c2a7b53114724a83f8fe89aaed7793"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github/zz_generated.mcp.go",
+            "digest": "sha256:705441e771eafcfa3fb26732ded07a3e7384496d186babd0caa06698cedb7d7c"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github/zz_generated.main.go",
+            "digest": "sha256:562de6dec36ee3a5f8e88b034b0f9ea9f866a035da6963ab01682842c7fe92a0"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github/zz_generated.docs.go",
+            "digest": "sha256:d44ac9436fe287bf7bdc0946cab6dc6dc2a27aca677adc339d0bf37dc83cba7c"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github/docs/schema.md",
+            "digest": "sha256:07c5a245ae00173947089559c8c2ed76b39de48e4aa7c017d86b9277dfcaaa4a"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-github/docs/list.yaml",
+            "digest": "sha256:941d70eb2a9c49be6e656359f7e1c57a2befaa5cfbe56abbe6408fd07645b491"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-trigger-watch",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:e08470b0e40d692f93e5f9569637599e80ff9aed9f691737b62d63bc3454658b",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch/forge-dev.yaml",
+            "digest": "sha256:123ac1b6abab4be3b55e7c20c36f54cc8eef341e2568129b6403a0597dbcc8dd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch/docs/usage.md",
+            "digest": "sha256:9e01850ac6605df67284e5e1806e68503e6defcb0cd19b879db3106e97f6a820"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch/zz_generated.runnable.yaml",
+            "digest": "sha256:1a41b3ee65fea15abd34e314d803058ce487ccc45c78a8d782da399c42f58367"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch/zz_generated.spec.go",
+            "digest": "sha256:f463eab6565bee92737e7551485cf3f572ec4b24b16833e1ce843bc93ecb3bf3"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch/zz_generated.mcp.go",
+            "digest": "sha256:3d056c06f06584a01581105cc6cb02224416450259ea1c516afb68e002453723"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch/zz_generated.main.go",
+            "digest": "sha256:999d673ee8e39fa62420a2907dfad70e03d4e587164a4b3286d41b5e8df62953"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch/zz_generated.docs.go",
+            "digest": "sha256:21d0cf38eb66e6d68f79b343439b6b628b413aaa43f5506aac713d565a0a0a8a"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch/docs/schema.md",
+            "digest": "sha256:0f929a9d862442e5f67784f38f4e098cdaaabe9cc2146d61637eb23084c8bc7f"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-trigger-watch/docs/list.yaml",
+            "digest": "sha256:c2ccab5070a68541dee54dfff10ef3968a0dfed29b2c775a975b17c809287a9c"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-artifact-container",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:458b74fd3e12d07db9065dd29f40773072ba8f53eac7f31920d81e405e0a7b88",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container/forge-dev.yaml",
+            "digest": "sha256:4491978e1e637f52cbdf02db31b9baca9ec9d17f5357560a8e45c444232a07f7"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container/docs/usage.md",
+            "digest": "sha256:66aff04a79e8ae91fe17640adca26738cfeb6376423f6509071f76b7718cb4a7"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container/zz_generated.runnable.yaml",
+            "digest": "sha256:db217d38098bb990d59bd080c8bfba6f575eb63fb8d28691a4e1cd2c4c34b992"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container/zz_generated.spec.go",
+            "digest": "sha256:1715f34a00664c8a5ac2eb8ceec119fa0973d6dff233772f7786aa5b0dacc417"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container/zz_generated.mcp.go",
+            "digest": "sha256:80ff9aa1bf97231a4b72661c8a29977c1d68cb268cc539817e5fdd7e5fab3f8b"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container/zz_generated.main.go",
+            "digest": "sha256:c5697fa3bc6045b5e92c181a2381143ab4bf1c614e332889239f88b3553d4373"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container/zz_generated.docs.go",
+            "digest": "sha256:cef3b746922e613a24899cb94975e77e7b9fe21dbb5d9f774f72b0a439dc1426"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container/docs/schema.md",
+            "digest": "sha256:bf8d014bfeab2a4318d45dd05ed2f1e7481ea187d91573b1d9d4761bab5702f3"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-container/docs/list.yaml",
+            "digest": "sha256:b49cbe856a54549382363d7a74e2501bf70a8735855a49e50b9d7444be0dbb05"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-artifact-release",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:357efb3f468754af46f9d715b12cd7d844e9ca693180ce7eb4a343204c7ca2c8",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release/forge-dev.yaml",
+            "digest": "sha256:ca2f009293ce2670ab15f77a8f7eeeeae1003e4990a0e179556d1afcd9ea6455"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release/docs/usage.md",
+            "digest": "sha256:0c827c698248eea7af54bcf22151014f09f6273593ef5442710cc8ea1f3d2d70"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release/zz_generated.runnable.yaml",
+            "digest": "sha256:603685ead640ab37d9a9b609a8dddad170b3c00671e6738b715d2914165b1f85"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release/zz_generated.spec.go",
+            "digest": "sha256:3a483e6bd3fbb5b12a53c927b9594e254bb001342f948d65e2741c6d7344d19c"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release/zz_generated.mcp.go",
+            "digest": "sha256:904b85562f9a14ba4a6b2d12b9674559ac4befcb877d768470afb2b74c3fc468"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release/zz_generated.main.go",
+            "digest": "sha256:e163407430718fd178c451cb71701cbea734fea1fd012d219d823d1d464da2ae"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release/zz_generated.docs.go",
+            "digest": "sha256:7ec50f6df1f31fd501288b6a26477eff78147bdbff43627b9d22cbe41900e610"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release/docs/schema.md",
+            "digest": "sha256:6f18006c95531a8e47cb562ce6d0d3e642c291a9fb2db3f8c22e8c488d75a992"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-release/docs/list.yaml",
+            "digest": "sha256:d01861f45d7678626a7f7149ec4060d4ec3a520cfe79efb0d4cb339b3cec11d1"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-artifact-talos",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:e1e2d1fe3f7a52668c48aa90c2b64f2157ae23c18d576b6b5f81232d7ebc49c3",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos/forge-dev.yaml",
+            "digest": "sha256:eaa238173768c6881ce0502a14558c614a9518ba0c1ee1606e6184516214a087"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos/docs/usage.md",
+            "digest": "sha256:b6077076125068496e930a90ec7d102c59cf40c603e07ca756d2a471fd9dc6ae"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos/zz_generated.runnable.yaml",
+            "digest": "sha256:c9030c30c96d399f80fa1666edf3f5e6b80114922c6e1fd3c4b8d9b54785c310"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos/zz_generated.spec.go",
+            "digest": "sha256:8c9b11ee776dcad6618746e6b720518d9daf375553346d03f89b27698fee556a"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos/zz_generated.mcp.go",
+            "digest": "sha256:2f9c97306ba1923f0b45dc43c877c691ec1a91f870c9a0267bf7cb62f91dce50"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos/zz_generated.main.go",
+            "digest": "sha256:c5a4aeb0e59ed5a7980df983bd04303535abf72d0ce236df0346e561aacf16b9"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos/zz_generated.docs.go",
+            "digest": "sha256:a6947587cf1a515125d3fa25955547d8e7d8f6cb2907944015ab95608659fca7"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos/docs/schema.md",
+            "digest": "sha256:f91fccad32a58d9700633dd95875b983e7b0a0f82989de6439ee8c82077bcf16"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-talos/docs/list.yaml",
+            "digest": "sha256:605eac658d88f976766d803068219914cbb96d8ff7ea76d596cefbf161b909b5"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-artifact-kubernetes",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:030f7354011fda030fa03ea149bc5570243486b0a9dc5a16de1a123d6d41703b",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes/forge-dev.yaml",
+            "digest": "sha256:bceabad8a0b342a8451b1aee4bff525d2bc841d3782b58a4fc121cd8eb190064"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes/docs/usage.md",
+            "digest": "sha256:210213f8dd5a25fea8c534da28a50f7631394d9a64ef1175ba22f0fba63e2e02"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes/zz_generated.runnable.yaml",
+            "digest": "sha256:b8e05f5a081d15e8ce92eaed9f3ec401af4e54240c1ed029099d9e044ce324fd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes/zz_generated.spec.go",
+            "digest": "sha256:eadea1a11ae717bfd32bc4030828839c8a8ec505be6795998f97186c104d4d3c"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes/zz_generated.mcp.go",
+            "digest": "sha256:20f255de3c8f977b8b255876fd2698328182b9d5da37948560fef08a0e3b5b15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes/zz_generated.main.go",
+            "digest": "sha256:9d92c08c9eb91f400f42aa9fe945ce8f7b5dbf2d6232b0daeba8253a9e38f346"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes/zz_generated.docs.go",
+            "digest": "sha256:12862cd7a15a40664698d850ae812ae9b5fb34fbcbb4dbb925f4a42c6c53c731"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes/docs/schema.md",
+            "digest": "sha256:d85b717a272828012c5bec646afe76f713d01398e2ac23df65e4e0ccef3139f2"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-artifact-kubernetes/docs/list.yaml",
+            "digest": "sha256:6ae10c26aed2641deab399311586e77e5e54e708a409dba447c2bafd7420ab3f"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "generate-docs",
+        "type": "command-output",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci",
+        "timestamp": "2026-12-25T03:16:46Z",
+        "version": "go-exit0"
+      },
+      {
+        "name": "gen-ci-manager-local",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:9844c225a60defbe65ebe1a14820efe5525809bd09652a7a0ac07e8a1c182ab2",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local/forge-dev.yaml",
+            "digest": "sha256:f0512c93f28ae1ba410f8c152b2071f2f0a3541b9a1a5f0050dc581900e98b61"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local/docs/usage.md",
+            "digest": "sha256:4b0edf4b302f6b5c8b57197ad0ada0d7e17698df16c895508ad698b835c0e6fb"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local/zz_generated.runnable.yaml",
+            "digest": "sha256:18e0f3c22791ef0f5d3c7c547800fad5300e4d91ff738167419b87fc2b115f63"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local/zz_generated.spec.go",
+            "digest": "sha256:01d8866e80aee39ec0473f25981d2048b240514a1a11801245ee6a41a6bf62fa"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local/zz_generated.mcp.go",
+            "digest": "sha256:d263b1dee1e15d674dd87086f13943ab6cf68099dec40935220ea145d982a07f"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local/zz_generated.main.go",
+            "digest": "sha256:dc9d5bd58bfd40d6272112c44c2198737b0e25f954ff9ba6966b253e2a880e95"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local/zz_generated.docs.go",
+            "digest": "sha256:14e064b9639f772a596cb402eecde38e93e363b1becdc1ca5e3a470bb517c1ba"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local/docs/schema.md",
+            "digest": "sha256:54e2cd828fe44473d068a5fd944934c1a843dfc1aa054881089bc69a1fc3a383"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-local/docs/list.yaml",
+            "digest": "sha256:76b23faca5a4b463849ca0a1919a21c80a8f8c20cea46d6713e16d8304627bb8"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-promotion-all",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:bdd6f07ae0456c3b2c8c181cdaae598023c88f8b5fade15e684bb551bf5b0d23",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all/forge-dev.yaml",
+            "digest": "sha256:87813748627aae1f0265dbe2b534804df66f82139c5b0389514e8b5099158e2a"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all/docs/usage.md",
+            "digest": "sha256:b082b80e83d70de5cf64d15e1732527c6c9ea87c0e158ab7edc03478fba17848"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all/zz_generated.runnable.yaml",
+            "digest": "sha256:8aad61fa9dcfe13f3e14dc3664ce517e679c39c9dad12510cb5879ceea362d86"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all/zz_generated.spec.go",
+            "digest": "sha256:d2f489f2da876d51d2a684efb9c71ef0823abda9066041a57e37531e2f51f1a1"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all/zz_generated.mcp.go",
+            "digest": "sha256:a173721d8b47834d04de4ad792eaaa5f08e12b3e01e1978f508ac5552f62b284"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all/zz_generated.main.go",
+            "digest": "sha256:e707d3ea8a64136da16bd415a20883ce124d9eba2bb189d130233c689c1d4efa"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all/zz_generated.docs.go",
+            "digest": "sha256:76e6bdbf6a4c808d618896dc35819b8a201e5a244042d1f27fd51dbc8eed3bfd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all/docs/schema.md",
+            "digest": "sha256:e254f3a9efb75fcca70ba8022255e0f3db8c37101fe56e0e90544cc10a1c5488"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-promotion-all/docs/list.yaml",
+            "digest": "sha256:c70fe1a1125b7708e0fb444611f907c2df5d82dc3535f23232dc83b4c7da2ec6"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "format-code",
+        "type": "generated",
+        "location": "forge-ci",
+        "timestamp": "2026-12-25T03:16:48Z",
+        "version": ""
+      },
+      {
+        "name": "gen-ci-state-git",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:d9103014a80d822999b86b0e4b676b7a6969732320553f800ac5c9d4258a203b",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git/forge-dev.yaml",
+            "digest": "sha256:890ddac1a0df8778c1ea596ccd34251780df2998cf333b330a92b8e33cdcacf3"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/revision/revision.v1.yaml",
+            "digest": "sha256:73bb05b40350646e8747a138bf9528523714490e802e65adccb375d5b977ba64"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git/docs/usage.md",
+            "digest": "sha256:49a2903522584b8fce7511b999fa13d3cb62b501298b71905a04021a210d4723"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git/zz_generated.runnable.yaml",
+            "digest": "sha256:890cafd20cc0737864e316f93b46c31b39ca5cbbc929ccfd39409324e80d5542"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git/zz_generated.spec.go",
+            "digest": "sha256:0e44bfb4fef74468b1b6a8fbc31ec1471a23a47847553e8bb839b5dacf0a268b"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git/zz_generated.mcp.go",
+            "digest": "sha256:24b2e6bc15a96a7562ab09c165dcb22b6fdb80795522c609c8c3485e248c5776"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git/zz_generated.main.go",
+            "digest": "sha256:ae717095f38ecacd6670b4f9acf2b18a2c59578734f6bf0d40e52ca46d564cf1"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git/zz_generated.docs.go",
+            "digest": "sha256:fed8863805835b259fa275b40cdd7e6a9be1c73642f4b74cfaf8ccd5a0473535"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git/docs/schema.md",
+            "digest": "sha256:e20c881dbad30a7674d8804cef886e3bdb2492748b4c5992d91fac96c67aaa8f"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-state-git/docs/list.yaml",
+            "digest": "sha256:bb90a5c7db60796ed4f7717acb8b3d00f9be43131259b89165b90282371c6351"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-manager-dryrun",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:9e925bc4cc239be81c8ac3e37495235b902f9af67c2083ca72a4a93aa296bded",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun/forge-dev.yaml",
+            "digest": "sha256:baa6dca7f396a005ce9d1cec3f052b49a4defefd939a08e53260a0b464709b8a"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun/docs/usage.md",
+            "digest": "sha256:82cf746d97e5ad4a0940f793983a3f4c69406fbb040d13607080dea63140133d"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun/zz_generated.runnable.yaml",
+            "digest": "sha256:02329cf64209ca495c662dedb77b1e38eca72c9655a02647e695c15d703893b0"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun/zz_generated.spec.go",
+            "digest": "sha256:85ca930ae727d6eeb01b641c374decd0e40f1a0ea7c2c0bff88e383d234cd65f"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun/zz_generated.mcp.go",
+            "digest": "sha256:e4ad6a7d572a42de2591127142d6c923785b9c5d2c62f0c71143f5a3ec85b335"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun/zz_generated.main.go",
+            "digest": "sha256:1d5a5bf22266464bde6f71ac8a8ae5edf74cccf296df5f3eab577e5f910fd7a8"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun/zz_generated.docs.go",
+            "digest": "sha256:3d9c923fa2d6b55bb773cdb7eb48396a13e44d640eb5833e51ab935f59b0d558"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun/docs/schema.md",
+            "digest": "sha256:9eb5281f4dd8b24d7cd9d9114626fb115d73cea8c09b22e0e5de40c430cb7e95"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-manager-dryrun/docs/list.yaml",
+            "digest": "sha256:931e8286ccc0a6e1ac907103c7404ba9a75c6e48c2350d2354bfec09af2eacd3"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "gen-ci-compute-local",
+        "type": "generated",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sha256:e12ee34d2e6098732d9187c503cccdd828fecc1f0a7c1a5bce611d15093e5b0e",
+        "dependencies": [
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local/forge-dev.yaml",
+            "digest": "sha256:6b2c7fc71fa12846eec1fe6f8cfbc1d6b53ea0fceffbc8218c48b2c3faefbde9"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/.forge/spec-cache/engines.v1.yaml",
+            "digest": "sha256:1878834b7d555b8d2f8288b7daaa4be3883891c7ab09e10edc013db7fd189a15"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local/docs/usage.md",
+            "digest": "sha256:2aae1079a720855447f7c1e530768b305c54bad2b68f35749accf03d46ce505a"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/LICENSE",
+            "digest": "sha256:0ffe48c39ab3691cda3c8c0ae7d3ec21972a3091cf62e5396292e7eda9f08fbd"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local/zz_generated.runnable.yaml",
+            "digest": "sha256:7c870a897b87927ef40ff9a47a2ec92e29c2c1c539f6033ca54c0d38eec1c2cc"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local/zz_generated.spec.go",
+            "digest": "sha256:2bf309607690142eb251ab7d030f3be945d33399c95bf67938d53c509c219488"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local/zz_generated.mcp.go",
+            "digest": "sha256:37759c01701f178a183178daaef100eaf3d7877c7d920ec7dd03ee9aaa42d6a9"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local/zz_generated.main.go",
+            "digest": "sha256:3299de2ba65fab8102ea689a7e7f4f7147128afe659c914214b4ffde4060091a"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local/zz_generated.docs.go",
+            "digest": "sha256:fb110a18fa1505b708415b8dd671775ab458349d32178f5b55bed9bd82bdbb70"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local/docs/schema.md",
+            "digest": "sha256:92c3bdd7356ca93a914c9e8d5a209c0460c3128d675dc04da3702c142f56719a"
+          },
+          {
+            "path": "/__w/forge-self-factory/forge-self-factory/forge-ci/cmd/ci-compute-local/docs/list.yaml",
+            "digest": "sha256:911a0110d741d890b8cbe5c4774834ec741a50eb412d67a0ece47f51a839ceed"
+          }
+        ],
+        "dependencyDetectorEngine": "forge://forge-dev"
+      },
+      {
+        "name": "resolve-spec",
+        "type": "command-output",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-ci",
+        "timestamp": "2026-12-25T03:16:45Z",
+        "version": "sh-exit0"
+      }
+    ]
+  }
+}
