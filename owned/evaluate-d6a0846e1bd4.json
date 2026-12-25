@@ -1,0 +1,44 @@
+{
+  "revision": {
+    "id": "d6a0846e1bd4",
+    "createdAt": "2026-12-25T01:13:21.747675921Z",
+    "repos": {
+      "forge": "ed9e1f89f123b5c13b5baa60bcffb584eda59fe9",
+      "forge-ci": "c5b8780909d050769f93a1971058d9f53177f738",
+      "forge-ci-spec": "bf20ba2d268461242b2f691ddf89cf2817dd0c7f",
+      "forge-dev-codegen": "c1feda7f560a08fe9657358127cea1ffa73cccbe",
+      "forge-factory": "33aa571e2579f7652f9964b07dccc91a0f0aac7c",
+      "forge-register": "e8ab3e2c007075fa9abf89cc0936aac8bc5c33f0",
+      "forge-register-spec": "55876235786daa137819e85e7145aeee76a35576",
+      "forge-revision-spec": "41e1068093c5f0e51422d7a7cc522d0596c70625",
+      "forge-self-factory": "d7d157a47ee069cba85d293965343d28f88c5430",
+      "forge-self-register": "6c95fdf23f8ea85e6b0988254d2e9a4e4c78ba5d"
+    }
+  },
+  "version": "v0.56.0",
+  "tag": "v0.56.0",
+  "previous": "v0.55.0",
+  "reason": "Release v0.56.0 (major): \"⚠ A command needs the home directory only for a path that keeps its default\" in forge-dev-codegen.",
+  "repos": {
+    "forge": "ed9e1f89f123b5c13b5baa60bcffb584eda59fe9",
+    "forge-ci": "c5b8780909d050769f93a1971058d9f53177f738",
+    "forge-ci-spec": "bf20ba2d268461242b2f691ddf89cf2817dd0c7f",
+    "forge-dev-codegen": "c1feda7f560a08fe9657358127cea1ffa73cccbe",
+    "forge-factory": "33aa571e2579f7652f9964b07dccc91a0f0aac7c",
+    "forge-register": "e8ab3e2c007075fa9abf89cc0936aac8bc5c33f0",
+    "forge-register-spec": "55876235786daa137819e85e7145aeee76a35576",
+    "forge-revision-spec": "41e1068093c5f0e51422d7a7cc522d0596c70625",
+    "forge-self-factory": "d7d157a47ee069cba85d293965343d28f88c5430"
+  },
+  "trees": {
+    "forge": "7872bb3a79727e2106ea186f48cf52486b20e3f0083626e6f536ea900b8a853b",
+    "forge-ci": "cd8758ef603d1a2d3f4da994bfbdc7e5edd241af1db51f5e44a39c0705320b9d",
+    "forge-ci-spec": "67379890e1ce9b1c052af32d7ce8b0d82f5f5f067de3034083829808164db54b",
+    "forge-dev-codegen": "0aa93f35442a59468fcd7741b6a7262818f881107f2613e4886f20bcae10b0e8",
+    "forge-factory": "f6705f19ad1d51e37ffa4d49842e2bf6e9afe04a4830d9064850c72750b07516",
+    "forge-register": "ee7ccf1a2125abe549e714ca5f480e8f271ef3cb0b5a94b118d9377cbaa70d5a",
+    "forge-register-spec": "0ce100344d12c0b0839b4039d35d6ce6e31b69019e0d0b4262d157ab344006b6",
+    "forge-revision-spec": "0e22f5f83f2109c48d118fe5044409ebd77c6074389bec0d3df872879adbfe16",
+    "forge-self-factory": "b39130de9c3055c869d76864c220a549c3d6463da1c11f19ff622bf517b7a016"
+  }
+}
