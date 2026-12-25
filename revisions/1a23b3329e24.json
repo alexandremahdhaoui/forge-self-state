@@ -1,0 +1,16 @@
+{
+  "createdAt": "2026-12-25T02:11:36.363740625Z",
+  "id": "1a23b3329e24",
+  "repos": {
+    "forge": "f872911e5c15ef460235ce32daa1d1b39483aa29",
+    "forge-ci": "c5b8780909d050769f93a1971058d9f53177f738",
+    "forge-ci-spec": "bf20ba2d268461242b2f691ddf89cf2817dd0c7f",
+    "forge-dev-codegen": "c1feda7f560a08fe9657358127cea1ffa73cccbe",
+    "forge-factory": "33aa571e2579f7652f9964b07dccc91a0f0aac7c",
+    "forge-register": "e8ab3e2c007075fa9abf89cc0936aac8bc5c33f0",
+    "forge-register-spec": "55876235786daa137819e85e7145aeee76a35576",
+    "forge-revision-spec": "41e1068093c5f0e51422d7a7cc522d0596c70625",
+    "forge-self-factory": "14a782aa4a3a3deb77fea62d13d51a30dd7f32d9",
+    "forge-self-register": "b923853e79587e97f2396e0725207b6badac0a74"
+  }
+}
