@@ -1,0 +1,44 @@
+{
+  "revision": {
+    "id": "63da34c44c67",
+    "createdAt": "2026-12-25T13:29:26.740921141Z",
+    "repos": {
+      "forge": "f00b2caf9a5769bc7c2e896d734f3b41ee9590ed",
+      "forge-ci": "2e39d68460842e171095d1aab22bc972151e2da2",
+      "forge-ci-spec": "642d5d3727251db91160f767e11482144793813e",
+      "forge-dev-codegen": "1c286be60a0310e1f3cd844da87f40f30f303f31",
+      "forge-factory": "61971d7f264daeaa192d35ad58e71521455dffde",
+      "forge-register": "ac02b142458ccf1fdd101ba90d5d5d7af7a13dae",
+      "forge-register-spec": "3605cb0788bb8b6922daa5c5b7c71b9c3fdd516c",
+      "forge-revision-spec": "7a6ef079f03830f0d4610d17006c45892730d3d2",
+      "forge-self-factory": "6d4ae5790e5d28296b1bca4a2f998d09c5c738e5",
+      "forge-self-register": "96e638549c13e0f1ba17f8b75e2828c1309b70ae"
+    }
+  },
+  "version": "v0.59.0",
+  "tag": "v0.59.0",
+  "previous": "v0.58.1",
+  "reason": "Release v0.59.0 (major): \"⚠ forge runs golangci-lint v2.16.0 in place of v2.13.1\" in forge.",
+  "repos": {
+    "forge": "f00b2caf9a5769bc7c2e896d734f3b41ee9590ed",
+    "forge-ci": "2e39d68460842e171095d1aab22bc972151e2da2",
+    "forge-ci-spec": "642d5d3727251db91160f767e11482144793813e",
+    "forge-dev-codegen": "1c286be60a0310e1f3cd844da87f40f30f303f31",
+    "forge-factory": "61971d7f264daeaa192d35ad58e71521455dffde",
+    "forge-register": "ac02b142458ccf1fdd101ba90d5d5d7af7a13dae",
+    "forge-register-spec": "3605cb0788bb8b6922daa5c5b7c71b9c3fdd516c",
+    "forge-revision-spec": "7a6ef079f03830f0d4610d17006c45892730d3d2",
+    "forge-self-factory": "6d4ae5790e5d28296b1bca4a2f998d09c5c738e5"
+  },
+  "trees": {
+    "forge": "3eafbe9a040495c10d078786d09e652640b7046cc50895884fd629387f8f19e5",
+    "forge-ci": "d8871c1fed906a55fc46b1787f182e7e535384e60d1c859a786b2d3c9c254334",
+    "forge-ci-spec": "253fa00517e5ea86ec6797350e829ee4f5aefb789354a90a95127a96f4f01830",
+    "forge-dev-codegen": "79a385929d7ae1c644ec3655a976c0b90da73c805bdab307a4b91e4db110183a",
+    "forge-factory": "ffb94c9ca661dd90b425b2e3a4f9e5d9175b478c23a355246e6e1f1ff24a5fef",
+    "forge-register": "be6bfdcca247efce649963aac80fc49748b1229eab8d7718aa10fc7768b5c7f1",
+    "forge-register-spec": "bfb994a01c2adb886883662d92373a8b799c6aa2e6c095e7bd1df74ae9ad1625",
+    "forge-revision-spec": "2afa4ed87b12a64dd7884367d700c611152f5394cd188cb9133c3c249a654618",
+    "forge-self-factory": "9db70d8f508bb068d8dfc1092ba8f1e4971b1898367dec6b5216652f7907aaf0"
+  }
+}
