@@ -1,0 +1,44 @@
+{
+  "revision": {
+    "id": "d8595c7fdab5",
+    "createdAt": "2026-12-25T03:15:00.57048137Z",
+    "repos": {
+      "forge": "2f1cfc6d9509cb3fdcc74f7a1917d68d86bd5fb0",
+      "forge-ci": "b3eb424bcaa9b6ddf4e51330503d88615dccd555",
+      "forge-ci-spec": "df1f6c772a4b62d5c21eb407869249ed31383e26",
+      "forge-dev-codegen": "e7ffc73bbe671e11925587790163d16183752c6b",
+      "forge-factory": "18ec6971741a34494540f1d394f01bb408f8a469",
+      "forge-register": "f896a0e889cecf2f0489b03f2d1bc0e24e5f70cf",
+      "forge-register-spec": "19ee0b62f4cbf2cc37070386771bdc0c991cfb02",
+      "forge-revision-spec": "2dcd5952540aaa11e8734da82dcfb6bda9fb1fb9",
+      "forge-self-factory": "816c6a63a8f14e6af9f8125f8f603dc29e67ab1e",
+      "forge-self-register": "b923853e79587e97f2396e0725207b6badac0a74"
+    }
+  },
+  "version": "v0.57.0",
+  "tag": "v0.57.0",
+  "previous": "v0.56.0",
+  "reason": "Release v0.57.0 (major): \"⚠ The stage of go-lint only reports, and go-format repairs every wrong format\" in forge.",
+  "repos": {
+    "forge": "2f1cfc6d9509cb3fdcc74f7a1917d68d86bd5fb0",
+    "forge-ci": "b3eb424bcaa9b6ddf4e51330503d88615dccd555",
+    "forge-ci-spec": "df1f6c772a4b62d5c21eb407869249ed31383e26",
+    "forge-dev-codegen": "e7ffc73bbe671e11925587790163d16183752c6b",
+    "forge-factory": "18ec6971741a34494540f1d394f01bb408f8a469",
+    "forge-register": "f896a0e889cecf2f0489b03f2d1bc0e24e5f70cf",
+    "forge-register-spec": "19ee0b62f4cbf2cc37070386771bdc0c991cfb02",
+    "forge-revision-spec": "2dcd5952540aaa11e8734da82dcfb6bda9fb1fb9",
+    "forge-self-factory": "816c6a63a8f14e6af9f8125f8f603dc29e67ab1e"
+  },
+  "trees": {
+    "forge": "b8142cc1d0ee19febc4c13e5de43a8ad93fa187e9c4e2b499ee9af24bde0799b",
+    "forge-ci": "d15165cfb42fbbb3f5be45d75ad0a83c444f8b491e953b09706cd6a109a377ec",
+    "forge-ci-spec": "eddd938f4c2b17be302d0a53cc4a158ec08d70fcb65d40c7d1b313b93ffc351b",
+    "forge-dev-codegen": "0d9967bea951dd42071d401490b87bc3a80518a552cf22d6753ed1bf440b07a8",
+    "forge-factory": "56a725ff9b0683eb21acf45167ed7474d65939f1138408f64572203bc0832847",
+    "forge-register": "06df8e0b7d171d0be5aeebf2eeedfea86a4e3452ef98394591f15ecfd31e153b",
+    "forge-register-spec": "d6f9c4506f0b2186e4d2b2083a1de0bd2e75ab0320bc027945111087f051f390",
+    "forge-revision-spec": "947948b7733f9cde42c2cc8b21354715b7ba129d938c2cf61702461b2faf1473",
+    "forge-self-factory": "aa0046064c27ae62d3ffa6c6dcdb4a8abd9ed3d6960b8204f40648e075ae290a"
+  }
+}
