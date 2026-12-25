@@ -1,0 +1,33 @@
+{
+  "revision": "b35fffab15e6",
+  "stage": "release",
+  "substage": "publish-revision",
+  "engine": "here",
+  "status": "passed",
+  "startedAt": "2026-12-25T21:54:31.997445221Z",
+  "duration": 28.517615314,
+  "output": "$ forge test run publish-members (in /__w/forge-self-factory/forge-self-factory/forge-self-register)\nRunning tests: stage=publish-members, name=publish-members-20261225-215434\n\nTest Results:\nStatus: passed\nTotal: 1\nPassed: 1\nFailed: 0\nCoverage: 0.0%\nSourced 1 environment variables from .envrc\n2026/12/25 21:54:34 Running tests for stage publish-members using generic-test-runner\n2026/12/25 21:54:34 Running tests: stage=publish-members name=publish-members-20261225-215434 command=sh\n2026/12/25 21:55:00 Stdout: publish-members: provenance e4a36185caeb\nadopted internal/github.com/alexandremahdhaoui/forge/0/1798235674: published by proof: revision e4a36185caeb\nadopted internal/github.com/alexandremahdhaoui/forge-ci/0/1798235688: published by proof: revision e4a36185caeb\nadopted internal/github.com/alexandremahdhaoui/forge-factory/0/1798235689: published by proof: revision e4a36185caeb\nadopted internal/github.com/alexandremahdhaoui/forge-register/0/1798235691: published by proof: revision e4a36185caeb\nadopted internal/github.com/alexandremahdhaoui/forge-ci-spec/0/1798235693: published by proof: revision e4a36185caeb\nadopted internal/github.com/alexandremahdhaoui/forge-revision-spec/0/1798235695: published by proof: revision e4a36185caeb\nadopted internal/github.com/alexandremahdhaoui/forge-register-spec/0/1798235696: published by proof: revision e4a36185caeb\nadopted internal/ghcr.io/alexandremahdhaoui/forge/0/1798235698: published by proof: revision e4a36185caeb\npublish-members: every member is on the internal track at e4a36185caeb\n2026/12/25 21:55:00 Stderr: go: downloading github.com/alexandremahdhaoui/forge-ci v0.59.0\ngo: downloading github.com/alexandremahdhaoui/forge v0.58.2-0.20261225123201-f00b2caf9a57\n",
+  "forge": {
+    "testReports": [
+      {
+        "id": "1864d364-c297-49a0-b633-7777b7d38955",
+        "stage": "publish-members",
+        "status": "passed",
+        "startTime": "2026-12-25T21:55:00.509592401Z",
+        "duration": 0,
+        "testStats": {
+          "total": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        },
+        "coverage": {
+          "enabled": false,
+          "percentage": 0
+        },
+        "createdAt": "2026-12-25T21:55:00.511143642Z",
+        "updatedAt": "2026-12-25T21:55:00.511143642Z"
+      }
+    ]
+  }
+}
