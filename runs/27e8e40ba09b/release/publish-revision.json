@@ -1,0 +1,33 @@
+{
+  "revision": "27e8e40ba09b",
+  "stage": "release",
+  "substage": "publish-revision",
+  "engine": "here",
+  "status": "passed",
+  "startedAt": "2026-12-25T00:46:40.502737441Z",
+  "duration": 12.033257749,
+  "output": "$ forge test run publish-members (in /__w/forge-self-factory/forge-self-factory/forge-self-register)\nRunning tests: stage=publish-members, name=publish-members-20261225-004642\n\nTest Results:\nStatus: passed\nTotal: 1\nPassed: 1\nFailed: 0\nCoverage: 0.0%\nSourced 1 environment variables from .envrc\n2026/12/25 00:46:42 Running tests for stage publish-members using generic-test-runner\n2026/12/25 00:46:42 Running tests: stage=publish-members name=publish-members-20261225-004642 command=sh\n2026/12/25 00:46:52 Stdout: publish-members: provenance c93c6865a43a\nadopted internal/github.com/alexandremahdhaoui/forge/0/1798159602: published by proof: revision c93c6865a43a\nadopted internal/github.com/alexandremahdhaoui/forge-ci/0/1798159603: published by proof: revision c93c6865a43a\nadopted internal/github.com/alexandremahdhaoui/forge-factory/0/1798159604: published by proof: revision c93c6865a43a\nadopted internal/github.com/alexandremahdhaoui/forge-register/0/1798159606: published by proof: revision c93c6865a43a\nadopted internal/github.com/alexandremahdhaoui/forge-ci-spec/0/1798159607: published by proof: revision c93c6865a43a\nadopted internal/github.com/alexandremahdhaoui/forge-revision-spec/0/1798159608: published by proof: revision c93c6865a43a\nadopted internal/github.com/alexandremahdhaoui/forge-register-spec/0/1798159609: published by proof: revision c93c6865a43a\nadopted internal/ghcr.io/alexandremahdhaoui/forge/0/1798159611: published by proof: revision c93c6865a43a\npublish-members: every member is on the internal track at c93c6865a43a\n",
+  "forge": {
+    "testReports": [
+      {
+        "id": "7c70ff03-33cc-4f30-a2d7-1859e1db268e",
+        "stage": "publish-members",
+        "status": "passed",
+        "startTime": "2026-12-25T00:46:52.530913572Z",
+        "duration": 0,
+        "testStats": {
+          "total": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        },
+        "coverage": {
+          "enabled": false,
+          "percentage": 0
+        },
+        "createdAt": "2026-12-25T00:46:52.532057331Z",
+        "updatedAt": "2026-12-25T00:46:52.532057331Z"
+      }
+    ]
+  }
+}
