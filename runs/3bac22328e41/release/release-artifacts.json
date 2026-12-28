@@ -1,0 +1,10 @@
+{
+  "revision": "3bac22328e41",
+  "stage": "release",
+  "substage": "release-artifacts",
+  "engine": "release-artifacts",
+  "status": "passed",
+  "startedAt": "2026-12-28T18:43:50.825174013Z",
+  "duration": 1303.471618695,
+  "message": "published v0.66.0"
+}
