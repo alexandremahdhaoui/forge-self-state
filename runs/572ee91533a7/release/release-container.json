@@ -1,0 +1,10 @@
+{
+  "revision": "572ee91533a7",
+  "stage": "release",
+  "substage": "release-container",
+  "engine": "release-container",
+  "status": "passed",
+  "startedAt": "2026-12-29T09:53:55.733086352Z",
+  "duration": 26.415464314,
+  "message": "published v0.69.0"
+}
