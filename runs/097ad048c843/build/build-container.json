@@ -1,0 +1,73 @@
+{
+  "revision": "097ad048c843",
+  "stage": "build",
+  "substage": "build-container",
+  "engine": "here",
+  "status": "passed",
+  "startedAt": "2026-12-29T06:31:36.454601866Z",
+  "duration": 88.335207513,
+  "output": "$ forge-factory sync (in /__w/forge-self-factory/forge-self-factory)\nsynced /__w/forge-self-factory/forge-self-factory\n  note: internal:ghcr.io/alexandremahdhaoui/forge v0.67.0 is unexamined, not known to be safe. This version was never checked.\nruntimes\n  reused pnpm@12.30.1\n  reused rust@1.97.0\n  reused uv@0.14.0\n  rust needs c-compiler (cc is the default linker driver): found on the host (cc at /usr/bin/cc)\ntoolchain binaries\n  reused mockery\n  reused golangci-lint\n$ forge-factory lock (in /__w/forge-self-factory/forge-self-factory)\nsynced /__w/forge-self-factory/forge-self-factory\n  wrote .forge/dependency-locks.json\n$ forge test run build-container (in /__w/forge-self-factory/forge-self-factory/forge-self-factory)\nRunning tests: stage=build-container, name=build-container-20261229-063137\n\nTest Results:\nStatus: passed\nSourced 1 environment variables from .envrc\n2026/12/29 06:31:37 Running tests for stage build-container using generic-test-runner\n2026/12/29 06:31:37 Running tests: stage=build-container name=build-container-20261229-063137 command=forge\n2026/12/29 06:33:02 Stderr: Sourced 1 environment variables from .envrc\n🔨 Building noop (the engine declares no incremental build)\n🔨 Building git-lfs (the engine declares no incremental build)\n🔨 Building toolchain (the engine declares no incremental build)\nBuilding 2 artifact(s) with forge://generic-builder...\n2026/12/29 06:31:42 Building 2 artifacts in batch using generic-builder\n2026/12/29 06:31:42 Building noop using generic-builder\n2026/12/29 06:31:42 Executing command: true [] (context: /__w/forge-self-factory/forge-self-factory/forge-self-factory) for linux/amd64\n2026/12/29 06:31:42 Building git-lfs using generic-builder\n2026/12/29 06:31:42 Executing command: sh [-c GOOS=\"$FORGE_OS\" GOARCH=\"$FORGE_ARCH\" CGO_ENABLED=0 go install github.com/git-lfs/git-lfs/v3@v3.8.1 \u0026\u0026 p=\"$(go env GOPATH)/bin/${FORGE_OS}_${FORGE_ARCH}/git-lfs\" \u0026\u0026 { [ -f \"$p\" ] || p=\"$(go env GOPATH)/bin/git-lfs\"; } \u0026\u0026 out=\"build/bin/git-lfs_${FORGE_OS}_${FORGE_ARCH}\" \u0026\u0026 { [ \"$FORGE_PLATFORM\" != \"$(go env GOHOSTOS)/$(go env GOHOSTARCH)\" ] || out=\"build/bin/git-lfs\"; } \u0026\u0026 install -D -m 0755 \"$p\" \"$out\"] (context: /__w/forge-self-factory/forge-self-factory/forge-self-factory) for linux/amd64, linux/arm64\n2026/12/29 06:32:02 Stderr: go: downloading github.com/git-lfs/git-lfs/v3 v3.8.1\ngo: downloading github.com/leonelquinteros/gotext v1.7.2\ngo: downloading github.com/git-lfs/gitobj/v2 v2.1.1\ngo: downloading github.com/git-lfs/pktline v0.0.0-20210330133718-06e9096e2825\ngo: downloading github.com/rubyist/tracerx v0.0.0-20170927163412-787959303086\ngo: downloading github.com/pkg/errors v0.9.1\ngo: downloading github.com/git-lfs/wildmatch/v2 v2.0.1\ngo: downloading github.com/golang/groupcache v0.0.0-20241129210726-2c02b8208cf8\ngo: downloading github.com/jmhodges/clock v1.2.0\ngo: downloading github.com/dpotapov/go-spnego v0.0.0-20210315154721-298b63a54430\ngo: downloading github.com/ssgelm/cookiejarparser v1.0.1\ngo: downloading golang.org/x/net v0.57.0\ngo: downloading github.com/olekukonko/ts v0.0.0-20171002115256-78ecb04241c0\ngo: downloading github.com/klauspost/compress v1.19.1\ngo: downloading github.com/spf13/pflag v1.0.9\ngo: downloading github.com/git-lfs/go-netrc v0.0.0-20250218165306-ba0029b43d11\ngo: downloading github.com/jcmturner/gokrb5/v8 v8.4.2\ngo: downloading github.com/jcmturner/gofork v1.0.0\ngo: downloading github.com/jcmturner/goidentity/v6 v6.0.1\ngo: downloading github.com/jcmturner/dnsutils/v2 v2.0.0\ngo: downloading github.com/hashicorp/go-uuid v1.0.2\ngo: downloading golang.org/x/text v0.40.0\ngo: downloading golang.org/x/crypto v0.54.0\ngo: downloading github.com/jcmturner/aescts/v2 v2.0.0\ngo: downloading github.com/jcmturner/rpc/v2 v2.0.3\nBuilding 1 artifact(s) with forge://github.com/alexandremahdhaoui/forge-engine-container/cmd/container-build-simple...\n2026/12/29 06:32:22 Building toolchain using container-build-simple\n2026/12/29 06:32:22 assembling toolchain: base buildpack-deps:stable, 96 files, 2 platform(s)\n2026/12/29 06:33:01 wrote /__w/forge-self-factory/forge-self-factory/forge-self-factory/build/images/toolchain.oci (sha256:112831f8059dd71e967af0b6cbc6ce975f85abd630f87de7b5795650c5dedffa)\n✅ Successfully built 4 artifact(s)\n",
+  "forge": {
+    "testReports": [
+      {
+        "id": "2d75b18a-8358-4a8b-a8b0-49913bbf9890",
+        "stage": "build-container",
+        "status": "passed",
+        "startTime": "2026-12-29T06:33:02.558158613Z",
+        "duration": 0,
+        "testStats": {
+          "total": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        },
+        "coverage": {
+          "enabled": false,
+          "percentage": 0
+        },
+        "createdAt": "2026-12-29T06:33:02.560585127Z",
+        "updatedAt": "2026-12-29T06:33:02.560585127Z"
+      }
+    ],
+    "artifacts": [
+      {
+        "name": "git-lfs",
+        "type": "binary",
+        "os": "linux",
+        "arch": "amd64",
+        "location": "forge-ci-artifact://097ad048c843/forge-self-factory/build/bin/git-lfs",
+        "timestamp": "2026-12-29T06:32:02Z",
+        "version": "sh-exit0",
+        "digest": "sha256:82d08123e0f157d4b61611d0325b3f2e6a2588c50dcf175c821d0de1c1425f85",
+        "entryDigest": "sha256:93ce92a28a25d17ee72688c5c08fab494f0ac544dd045d83246eb2b9c8b3c695"
+      },
+      {
+        "name": "git-lfs",
+        "type": "binary",
+        "os": "linux",
+        "arch": "arm64",
+        "location": "forge-ci-artifact://097ad048c843/forge-self-factory/build/bin/git-lfs_linux_arm64",
+        "timestamp": "2026-12-29T06:32:22Z",
+        "version": "sh-exit0",
+        "digest": "sha256:dc91d801bfdedbf517f4a15270e384fb9ace29f25d75831e4603be953b0d8ab0",
+        "entryDigest": "sha256:93ce92a28a25d17ee72688c5c08fab494f0ac544dd045d83246eb2b9c8b3c695"
+      },
+      {
+        "name": "toolchain",
+        "type": "container",
+        "location": "forge-ci-artifact://097ad048c843/forge-self-factory/build/images/toolchain.oci",
+        "timestamp": "2026-12-29T06:33:01Z",
+        "version": "sha256:112831f8059dd71e967af0b6cbc6ce975f85abd630f87de7b5795650c5dedffa",
+        "entryDigest": "sha256:af258e01401f83af587a32d437f49c7e2306914e312a84c59e80135b1dbe2e39"
+      },
+      {
+        "name": "noop",
+        "type": "command-output",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-self-factory",
+        "timestamp": "2026-12-29T06:31:42Z",
+        "version": "true-exit0",
+        "entryDigest": "sha256:d9f59c094a0a438b9a4f075f2c8c51c42ffa049908ad04ee1dddc7f865c58232"
+      }
+    ]
+  }
+}
