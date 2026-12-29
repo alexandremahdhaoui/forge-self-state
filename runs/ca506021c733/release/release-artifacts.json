@@ -1,0 +1,10 @@
+{
+  "revision": "ca506021c733",
+  "stage": "release",
+  "substage": "release-artifacts",
+  "engine": "release-artifacts",
+  "status": "passed",
+  "startedAt": "2026-12-29T19:46:38.02598563Z",
+  "duration": 1359.539690054,
+  "message": "published v0.71.0"
+}
