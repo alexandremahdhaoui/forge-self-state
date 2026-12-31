@@ -1,5 +1,5 @@
 {
-  "state": "started",
+  "state": "finished",
   "decision": {
     "revision": {
       "id": "23831a17211b",
@@ -54,6 +54,7 @@
     }
   },
   "startedAt": "2026-12-31T13:45:29.332598905Z",
+  "finishedAt": "2026-12-31T18:23:41.236465259Z",
   "newer": {
     "forge-ci": 2
   }
