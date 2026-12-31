@@ -21,7 +21,7 @@
   "version": "v0.75.0",
   "tag": "v0.75.0",
   "previous": "v0.74.0",
-  "reason": "Release v0.75.0 (major): \"⚠ A revision names the whole workspace, and a release that stopped gets completed first\" in forge-ci.",
+  "reason": "Release v0.75.0 started at 2026-12-31T13:45:29Z and did not finish. This run completes it first, from its own commits.",
   "repos": {
     "forge": "5e699e989758d7a28b0d24e9b7931404a8cf4a42",
     "forge-ci": "b916947dde15a3351b1c239e47a2e7d1e1059590",
