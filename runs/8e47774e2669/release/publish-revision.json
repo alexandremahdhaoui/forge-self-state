@@ -1,0 +1,33 @@
+{
+  "revision": "8e47774e2669",
+  "stage": "release",
+  "substage": "publish-revision",
+  "engine": "here",
+  "status": "passed",
+  "startedAt": "2026-12-31T12:06:26.53126037Z",
+  "duration": 34.817988185,
+  "output": "$ forge test run publish-members (in /__w/forge-self-factory/forge-self-factory/forge-self-register)\nRunning tests: stage=publish-members, name=publish-members-20261231-120628\n\nTest Results:\nStatus: passed\nSourced 1 environment variables from .envrc\n2026/12/31 12:06:28 Running tests for stage publish-members using generic-test-runner\n2026/12/31 12:06:28 Running tests: stage=publish-members name=publish-members-20261231-120628 command=sh\n2026/12/31 12:07:01 Stdout: publish-members: provenance 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge/0/1798718788: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge-ci/0/1798718789: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge-factory/0/1798718790: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge-register/0/1798718792: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge-ci-spec/0/1798718793: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge-revision-spec/0/1798718794: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge-register-spec/0/1798718795: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge-dev-codegen/0/1798718797: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge-engine-kubernetes/0/1798718798: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/forge-engine-container/0/1798718800: published by proof: revision 8e47774e2669\nadopted internal/github.com/alexandremahdhaoui/testenv-vm/0/1798718801: published by proof: revision 8e47774e2669\nadopted internal/ghcr.io/alexandremahdhaoui/forge/0/1798718802: published by proof: revision 8e47774e2669\npublish-members: every member is on the internal track at 8e47774e2669\nup-to-date internal/ghcr.io/alexandremahdhaoui/forge/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge-ci-spec/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge-ci/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge-dev-codegen/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge-engine-container/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge-engine-kubernetes/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge-factory/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge-register-spec/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge-register/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge-revision-spec/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/forge/0/1798718804: v0.74.0 is the newest release in track 0\nup-to-date internal/github.com/alexandremahdhaoui/testenv-vm/0/1798718804: v0.74.0 is the newest release in track 0\ninternal packages that no public database was asked about: 12\nevaluate: 12 verdicts, 0 adopted, 0 aborted, 0 unmeasured\n",
+  "forge": {
+    "testReports": [
+      {
+        "id": "25a5220d-a6c2-4b02-946f-1a84c59f93fe",
+        "stage": "publish-members",
+        "status": "passed",
+        "startTime": "2026-12-31T12:07:01.342302576Z",
+        "duration": 0,
+        "testStats": {
+          "total": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        },
+        "coverage": {
+          "enabled": false,
+          "percentage": 0
+        },
+        "createdAt": "2026-12-31T12:07:01.344134735Z",
+        "updatedAt": "2026-12-31T12:07:01.344134735Z"
+      }
+    ]
+  }
+}
