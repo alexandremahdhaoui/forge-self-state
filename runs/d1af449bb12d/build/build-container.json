@@ -1,0 +1,95 @@
+{
+  "revision": "d1af449bb12d",
+  "stage": "build",
+  "substage": "build-container",
+  "engine": "here",
+  "status": "passed",
+  "startedAt": "2026-12-31T00:59:22.126097855Z",
+  "duration": 80.013935892,
+  "output": "$ forge-factory sync (in /__w/forge-self-factory/forge-self-factory)\nsynced /__w/forge-self-factory/forge-self-factory\n  note: internal:ghcr.io/alexandremahdhaoui/forge v0.72.0 is unexamined, not known to be safe. This version was never checked.\nruntimes\n  reused pnpm@12.30.1\n  reused rust@1.97.0\n  reused uv@0.14.0\n  rust needs c-compiler (cc is the default linker driver): found on the host (cc at /usr/bin/cc)\ntoolchain binaries\n  reused mockery\n  reused golangci-lint\n$ forge-factory lock (in /__w/forge-self-factory/forge-self-factory)\nsynced /__w/forge-self-factory/forge-self-factory\n  wrote .forge/dependency-locks.json\n$ forge test run build-container (in /__w/forge-self-factory/forge-self-factory/forge-self-factory)\nRunning tests: stage=build-container, name=build-container-20261231-005923\n\nTest Results:\nStatus: passed\nSourced 1 environment variables from .envrc\n2026/12/31 00:59:23 Running tests for stage build-container using generic-test-runner\n2026/12/31 00:59:23 Running tests: stage=build-container name=build-container-20261231-005923 command=forge\n2026/12/31 01:00:38 Stderr: Sourced 1 environment variables from .envrc\n🔨 Building noop (the engine declares no incremental build)\n🔨 Building git-lfs (the engine declares no incremental build)\n🔨 Building bwrap (the engine declares no incremental build)\n🔨 Building toolchain (the engine declares no incremental build)\nBuilding 3 artifact(s) with forge://generic-builder...\n2026/12/31 00:59:27 Building 3 artifacts in batch using generic-builder\n2026/12/31 00:59:27 Building noop using generic-builder\n2026/12/31 00:59:27 Executing command: true [] (context: /__w/forge-self-factory/forge-self-factory/forge-self-factory) for linux/amd64\n2026/12/31 00:59:27 Building git-lfs using generic-builder\n2026/12/31 00:59:27 Executing command: sh [-c GOOS=\"$FORGE_OS\" GOARCH=\"$FORGE_ARCH\" CGO_ENABLED=0 go install github.com/git-lfs/git-lfs/v3@v3.8.1 \u0026\u0026 p=\"$(go env GOPATH)/bin/${FORGE_OS}_${FORGE_ARCH}/git-lfs\" \u0026\u0026 { [ -f \"$p\" ] || p=\"$(go env GOPATH)/bin/git-lfs\"; } \u0026\u0026 out=\"build/bin/git-lfs_${FORGE_OS}_${FORGE_ARCH}\" \u0026\u0026 { [ \"$FORGE_PLATFORM\" != \"$(go env GOHOSTOS)/$(go env GOHOSTARCH)\" ] || out=\"build/bin/git-lfs\"; } \u0026\u0026 install -D -m 0755 \"$p\" \"$out\"] (context: /__w/forge-self-factory/forge-self-factory/forge-self-factory) for linux/amd64, linux/arm64\n2026/12/31 00:59:37 Stderr: go: downloading github.com/git-lfs/git-lfs/v3 v3.8.1\ngo: downloading github.com/leonelquinteros/gotext v1.7.2\ngo: downloading github.com/git-lfs/gitobj/v2 v2.1.1\ngo: downloading github.com/git-lfs/pktline v0.0.0-20210330133718-06e9096e2825\ngo: downloading github.com/rubyist/tracerx v0.0.0-20170927163412-787959303086\ngo: downloading github.com/pkg/errors v0.9.1\ngo: downloading github.com/git-lfs/wildmatch/v2 v2.0.1\ngo: downloading github.com/golang/groupcache v0.0.0-20241129210726-2c02b8208cf8\ngo: downloading github.com/jmhodges/clock v1.2.0\ngo: downloading github.com/dpotapov/go-spnego v0.0.0-20210315154721-298b63a54430\ngo: downloading github.com/ssgelm/cookiejarparser v1.0.1\ngo: downloading golang.org/x/net v0.57.0\ngo: downloading github.com/olekukonko/ts v0.0.0-20171002115256-78ecb04241c0\ngo: downloading golang.org/x/sys v0.47.0\ngo: downloading github.com/klauspost/compress v1.19.1\ngo: downloading github.com/spf13/pflag v1.0.9\ngo: downloading github.com/git-lfs/go-netrc v0.0.0-20250218165306-ba0029b43d11\ngo: downloading github.com/jcmturner/gokrb5/v8 v8.4.2\ngo: downloading github.com/jcmturner/gofork v1.0.0\ngo: downloading github.com/hashicorp/go-uuid v1.0.2\ngo: downloading github.com/jcmturner/dnsutils/v2 v2.0.0\ngo: downloading github.com/jcmturner/goidentity/v6 v6.0.1\ngo: downloading golang.org/x/text v0.40.0\ngo: downloading golang.org/x/crypto v0.54.0\ngo: downloading github.com/jcmturner/aescts/v2 v2.0.0\ngo: downloading github.com/jcmturner/rpc/v2 v2.0.3\n2026/12/31 00:59:57 Building bwrap using generic-builder\n2026/12/31 00:59:57 Executing command: sh [-c case \"$FORGE_ARCH\" in amd64) sum=e02257507a93bbf4efc682873378967de1692e8794c09a04be801f4001d9cb58 ;; arm64) sum=8fb89c2cc941e88349c23748b87acaff32a43fe1b308380a7bcc77309bd1ffe8 ;; *) echo \"bubblewrap has no pinned package for $FORGE_ARCH\" \u003e\u00262; exit 1 ;; esac \u0026\u0026 package=\"$FORGE_OUT.deb\" \u0026\u0026 mkdir -p \"$(dirname \"$FORGE_OUT\")\" \u0026\u0026 curl -fsSL --retry 5 -o \"$package\" \"https://snapshot.debian.org/archive/debian/20261015T030350Z/pool/main/b/bubblewrap/bubblewrap_0.13.1-1_$FORGE_ARCH.deb\" \u0026\u0026 echo \"$sum  $package\" | sha256sum -c - \u0026\u0026 dpkg-deb --fsys-tarfile \"$package\" | tar -xO ./usr/bin/bwrap \u003e \"$FORGE_OUT\" \u0026\u0026 chmod 0755 \"$FORGE_OUT\" \u0026\u0026 rm \"$package\"] (context: /__w/forge-self-factory/forge-self-factory/forge-self-factory) for linux/amd64, linux/arm64\n2026/12/31 00:59:57 Stdout: build/bin/bwrap.deb: OK\n2026/12/31 00:59:57 Stdout: build/bin/bwrap_linux_arm64.deb: OK\nBuilding 1 artifact(s) with forge://github.com/alexandremahdhaoui/forge-engine-container/cmd/container-build-simple...\n2026/12/31 00:59:57 Building toolchain using container-build-simple\n2026/12/31 00:59:57 assembling toolchain: base buildpack-deps:stable, 99 files, 2 platform(s)\n2026/12/31 01:00:37 wrote /__w/forge-self-factory/forge-self-factory/forge-self-factory/build/images/toolchain.oci (sha256:fd76cf4b0585afd163d4845d4ca1aedb943cefd52b2bf0c1771f6bc09a5ad895)\n✅ Successfully built 6 artifact(s)\n",
+  "forge": {
+    "testReports": [
+      {
+        "id": "738bc5ac-f4fa-455d-8a4e-bc74301f5326",
+        "stage": "build-container",
+        "status": "passed",
+        "startTime": "2026-12-31T01:00:38.336810609Z",
+        "duration": 0,
+        "testStats": {
+          "total": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        },
+        "coverage": {
+          "enabled": false,
+          "percentage": 0
+        },
+        "createdAt": "2026-12-31T01:00:38.340325032Z",
+        "updatedAt": "2026-12-31T01:00:38.340325032Z"
+      }
+    ],
+    "artifacts": [
+      {
+        "name": "git-lfs",
+        "type": "binary",
+        "os": "linux",
+        "arch": "arm64",
+        "location": "forge-ci-artifact://d1af449bb12d/forge-self-factory/build/bin/git-lfs_linux_arm64",
+        "timestamp": "2026-12-31T00:59:57Z",
+        "version": "sh-exit0",
+        "digest": "sha256:dc91d801bfdedbf517f4a15270e384fb9ace29f25d75831e4603be953b0d8ab0",
+        "entryDigest": "sha256:93ce92a28a25d17ee72688c5c08fab494f0ac544dd045d83246eb2b9c8b3c695"
+      },
+      {
+        "name": "bwrap",
+        "type": "binary",
+        "os": "linux",
+        "arch": "amd64",
+        "location": "forge-ci-artifact://d1af449bb12d/forge-self-factory/build/bin/bwrap",
+        "timestamp": "2026-12-31T00:59:57Z",
+        "version": "sh-exit0",
+        "digest": "sha256:263a40b4dca7b24d47c05bf2f64d05093dbefa8577c556c9a185040a173bf7b8",
+        "entryDigest": "sha256:edda45c77fd1865cdc8df7ce97c4d22648d908d286894ab47ba2b0c5967b16a7"
+      },
+      {
+        "name": "bwrap",
+        "type": "binary",
+        "os": "linux",
+        "arch": "arm64",
+        "location": "forge-ci-artifact://d1af449bb12d/forge-self-factory/build/bin/bwrap_linux_arm64",
+        "timestamp": "2026-12-31T00:59:57Z",
+        "version": "sh-exit0",
+        "digest": "sha256:b4d224e59b242f9f638631cd61a07c95d9465aeaef1ddc25e540e22d2ea35dee",
+        "entryDigest": "sha256:edda45c77fd1865cdc8df7ce97c4d22648d908d286894ab47ba2b0c5967b16a7"
+      },
+      {
+        "name": "toolchain",
+        "type": "container",
+        "location": "forge-ci-artifact://d1af449bb12d/forge-self-factory/build/images/toolchain.oci",
+        "timestamp": "2026-12-31T01:00:37Z",
+        "version": "sha256:fd76cf4b0585afd163d4845d4ca1aedb943cefd52b2bf0c1771f6bc09a5ad895",
+        "entryDigest": "sha256:4dc5690cd3676fcf972526305a6bf471be19e23b21c3f25509930a6b5e6a1c7b"
+      },
+      {
+        "name": "noop",
+        "type": "command-output",
+        "location": "/__w/forge-self-factory/forge-self-factory/forge-self-factory",
+        "timestamp": "2026-12-31T00:59:27Z",
+        "version": "true-exit0",
+        "entryDigest": "sha256:d9f59c094a0a438b9a4f075f2c8c51c42ffa049908ad04ee1dddc7f865c58232"
+      },
+      {
+        "name": "git-lfs",
+        "type": "binary",
+        "os": "linux",
+        "arch": "amd64",
+        "location": "forge-ci-artifact://d1af449bb12d/forge-self-factory/build/bin/git-lfs",
+        "timestamp": "2026-12-31T00:59:37Z",
+        "version": "sh-exit0",
+        "digest": "sha256:82d08123e0f157d4b61611d0325b3f2e6a2588c50dcf175c821d0de1c1425f85",
+        "entryDigest": "sha256:93ce92a28a25d17ee72688c5c08fab494f0ac544dd045d83246eb2b9c8b3c695"
+      }
+    ]
+  }
+}
