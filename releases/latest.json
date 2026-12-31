@@ -53,5 +53,8 @@
       "testenv-vm": "e7aa873741403a8dfe23e0fbd48026c687ff83e3fb22c5b628fc2fbfb77e26a0"
     }
   },
-  "startedAt": "2026-12-31T13:45:29.332598905Z"
+  "startedAt": "2026-12-31T13:45:29.332598905Z",
+  "newer": {
+    "forge-ci": 2
+  }
 }
