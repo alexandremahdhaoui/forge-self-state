@@ -4,8 +4,8 @@
   "substage": "registry",
   "engine": "release-artifacts",
   "status": "passed",
-  "startedAt": "2026-12-31T13:34:13.462821983Z",
-  "duration": 12.018195098,
+  "startedAt": "2026-12-31T17:54:28.264762185Z",
+  "duration": 9.375778666,
   "message": "/__w/forge-self-factory/forge-self-factory/.forge-ci/artifacts/registry/index.json has no signature yet, missing index.json.sig",
   "forge": {
     "artifacts": [
@@ -326,6 +326,6 @@
     "build/build-container forge-ci-artifact://23831a17211b/forge-self-factory/build/images/toolchain.oci": "8934679ce35df56bc9f59a31bbe42fab517526b13ba6aa66c612c128ed217434"
   },
   "built": {
-    ".forge-ci/artifacts/registry/index.json": "d9207647b2c13f412c8a9aa6ce96221a808a6abd3e4e18e778d4afffdf74d547"
+    ".forge-ci/artifacts/registry/index.json": "d8107b84c60a247cd286d0d7cbfdd02b68b21b5c2074f9dec39e6a37c00ad237"
   }
 }
