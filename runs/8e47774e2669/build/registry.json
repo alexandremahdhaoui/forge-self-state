@@ -1,0 +1,21 @@
+{
+  "revision": "8e47774e2669",
+  "stage": "build",
+  "substage": "registry",
+  "engine": "release-artifacts",
+  "status": "passed",
+  "startedAt": "2026-12-31T11:34:15.551379764Z",
+  "duration": 11.263634034,
+  "message": "/__w/forge-self-factory/forge-self-factory/.forge-ci/artifacts/registry/index.json has no signature yet, missing index.json.sig",
+  "forge": {
+    "artifacts": [
+      {
+        "name": "registry",
+        "type": "registry",
+        "location": ".forge-ci/artifacts/registry/index.json",
+        "timestamp": "",
+        "version": ""
+      }
+    ]
+  }
+}
