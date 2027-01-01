@@ -1,5 +1,5 @@
 {
-  "state": "started",
+  "state": "finished",
   "decision": {
     "revision": {
       "id": "a156e7534e04",
@@ -53,5 +53,6 @@
       "testenv-vm": "e7aa873741403a8dfe23e0fbd48026c687ff83e3fb22c5b628fc2fbfb77e26a0"
     }
   },
-  "startedAt": "2027-01-01T17:27:26.277214037Z"
+  "startedAt": "2027-01-01T17:27:26.277214037Z",
+  "finishedAt": "2027-01-01T17:46:17.917654476Z"
 }
