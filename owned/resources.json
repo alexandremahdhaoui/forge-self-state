@@ -36,6 +36,10 @@
     "manager": "github"
   },
   {
+    "resource": "actions-secret/alexandremahdhaoui/forge-self-factory/FORGE_IMAGE_KEY",
+    "manager": "github"
+  },
+  {
     "resource": "actions-secret/alexandremahdhaoui/forge-self-factory/FORGE_REGISTRY_KEY",
     "manager": "github"
   },
