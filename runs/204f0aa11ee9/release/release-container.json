@@ -1,0 +1,19 @@
+{
+  "revision": "204f0aa11ee9",
+  "stage": "release",
+  "substage": "release-container",
+  "engine": "release-container",
+  "status": "passed",
+  "startedAt": "2027-01-02T00:59:00.187636144Z",
+  "duration": 35.096331339,
+  "message": "published v0.77.0",
+  "version": "v0.77.0",
+  "used": {
+    "build/build-container /__w/forge-self-factory/forge-self-factory/forge-self-factory": "no digest, built for v0.77.0",
+    "build/build-container forge-ci-artifact://204f0aa11ee9/forge-self-factory/build/bin/bwrap": "263a40b4dca7b24d47c05bf2f64d05093dbefa8577c556c9a185040a173bf7b8",
+    "build/build-container forge-ci-artifact://204f0aa11ee9/forge-self-factory/build/bin/bwrap_linux_arm64": "b4d224e59b242f9f638631cd61a07c95d9465aeaef1ddc25e540e22d2ea35dee",
+    "build/build-container forge-ci-artifact://204f0aa11ee9/forge-self-factory/build/bin/git-lfs": "82d08123e0f157d4b61611d0325b3f2e6a2588c50dcf175c821d0de1c1425f85",
+    "build/build-container forge-ci-artifact://204f0aa11ee9/forge-self-factory/build/bin/git-lfs_linux_arm64": "dc91d801bfdedbf517f4a15270e384fb9ace29f25d75831e4603be953b0d8ab0",
+    "build/build-container forge-ci-artifact://204f0aa11ee9/forge-self-factory/build/images/toolchain.oci": "9a638a32592d451f99ee8ba429c715772cf5371917332fd3600c6c5e5139233d"
+  }
+}
